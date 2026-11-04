@@ -618,9 +618,61 @@
 #addrDist{font-size:13px;color:#ffd66b;font-weight:600;margin:10px 0;line-height:1.5}
 #addrConfirm{width:100%;padding:13px;border-radius:11px;border:1px solid #7bffb8;background:rgba(30,120,80,.5);color:#eafff3;font-size:15px;font-weight:700;letter-spacing:2px;cursor:pointer}
 #addrConfirm:hover{background:rgba(40,160,105,.7)}
+#themeBtn{position:fixed;left:14px;bottom:14px;z-index:80;pointer-events:auto;border-radius:999px;border:1px solid var(--line,rgba(125,211,252,.4));background:rgba(8,22,38,.92);color:#e8f4ff;font:700 12px/1 "Segoe UI",sans-serif;padding:10px 14px;cursor:pointer;letter-spacing:.4px;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+html[data-theme="light"]{
+  --ink:#eef5fb;--glass:rgba(255,255,255,.94);--line:rgba(14,90,120,.28);
+  --mint:#0f766e;--gold:#8a5a00;--sky:#075985;--text:#122033;--muted:#3d5168
+}
+html[data-theme="light"],html[data-theme="light"] body{background:#e7f2f8;color:#122033}
+html[data-theme="light"] #hud{color:#122033}
+html[data-theme="light"] #themeBtn{background:#fff;color:#122033;border-color:rgba(14,90,120,.35)}
+html[data-theme="light"] #mission,html[data-theme="light"] #stats,html[data-theme="light"] #map,
+html[data-theme="light"] #controls,html[data-theme="light"] #mapkey,html[data-theme="light"] #warn,
+html[data-theme="light"] #charge,html[data-theme="light"] #banner{
+  background:rgba(255,255,255,.92)!important;color:#122033!important;border-color:rgba(14,90,120,.28)!important;text-shadow:none!important}
+html[data-theme="light"] #miles,html[data-theme="light"] #money,html[data-theme="light"] #coinBig,html[data-theme="light"] #walkCoins{color:#8a5a00!important;text-shadow:none}
+html[data-theme="light"] #trips,#battpct,#est,#battlabel,#mapkey{color:#3d5168}
+html[data-theme="light"] #home,html[data-theme="light"] #signup,html[data-theme="light"] #addr{
+  background:linear-gradient(180deg,rgba(232,244,250,.94),rgba(214,232,242,.97))!important;color:#122033}
+html[data-theme="light"] #homeBox,html[data-theme="light"] #signupBox,html[data-theme="light"] #addrBox,
+html[data-theme="light"] .crPanel,html[data-theme="light"] #decoPanel,html[data-theme="light"] #chatPanel{
+  background:rgba(255,255,255,.96)!important;color:#122033!important;border-color:rgba(14,90,120,.28)!important;
+  box-shadow:0 18px 50px rgba(20,60,90,.12)!important}
+html[data-theme="light"] #homeBox h1,html[data-theme="light"] #signupBox h1,html[data-theme="light"] #addrBox h1,
+html[data-theme="light"] .crPanel h2{color:#075985!important}
+html[data-theme="light"] #homeSub,html[data-theme="light"] .sgSub,html[data-theme="light"] .hbNote,
+html[data-theme="light"] #homeTrips,html[data-theme="light"] .crPanel .avNote,html[data-theme="light"] #addrBox .note{color:#3d5168!important}
+html[data-theme="light"] .hSect h2,html[data-theme="light"] .crLabel,html[data-theme="light"] #decoPanel h3{color:#075985!important;border-top-color:rgba(14,90,120,.18)}
+html[data-theme="light"] .upName,html[data-theme="light"] .upDesc,html[data-theme="light"] #hbAddrRow{color:#122033}
+html[data-theme="light"] #signupBox label{color:#075985}
+html[data-theme="light"] #signupBox input,html[data-theme="light"] #addrIn,html[data-theme="light"] #destSel,
+html[data-theme="light"] #destIn,html[data-theme="light"] #hbName,html[data-theme="light"] #chatIn,
+html[data-theme="light"] #bbAdmin input,html[data-theme="light"] #bbAdmin textarea,html[data-theme="light"] #bbPw,
+html[data-theme="light"] #codeIn{
+  background:#f4f8fb!important;color:#122033!important;border-color:rgba(14,90,120,.35)!important}
+html[data-theme="light"] .skinBtn,html[data-theme="light"] .upBuy,html[data-theme="light"] #decoPanel .dItem,
+html[data-theme="light"] #decoTools button,html[data-theme="light"] #walkTop button,html[data-theme="light"] .crTile,
+html[data-theme="light"] .crTab{
+  background:#f3f7fb!important;color:#122033!important;border-color:rgba(14,90,120,.28)!important}
+html[data-theme="light"] .crTab.on{background:#0f766e!important;color:#fff!important}
+html[data-theme="light"] #walkHint,html[data-theme="light"] #chatToggle{background:rgba(255,255,255,.94)!important;color:#122033!important;border-color:rgba(14,90,120,.28)!important}
+html[data-theme="light"] #chatLog,html[data-theme="light"] #chatHead,html[data-theme="light"] #chatForm{color:#122033}
+html[data-theme="light"] #chatLog .m b{color:#075985}
+html[data-theme="light"] #overlay{background:rgba(232,244,250,.9)!important;color:#122033}
+html[data-theme="light"] #overlay p,html[data-theme="light"] #benchStep,html[data-theme="light"] #screwInfo{color:#243648}
+html[data-theme="light"] #part{background:linear-gradient(#f7fbfe,#d5e4ee)!important;border-color:#7aa0b5!important}
+html[data-theme="light"] #overlayBtn,#hbRoom,#hbCustomize{color:#08343a}
+html[data-theme="light"] #sgBtn,#flyBtn,#addrBtn,#addrConfirm,#overlayBtn{background:#0f766e!important;color:#fff!important}
+html[data-theme="light"] .crBadge{background:#fff!important;color:#075985!important}
+html[data-theme="light"] #hbAcademy{color:#8a5a00}
+html[data-theme="light"] .bm,html[data-theme="light"] .bb{background:#f7fbfe!important;color:#122033}
+html[data-theme="light"] .bm .t,html[data-theme="light"] .bb .bt{color:#122033!important}
+html[data-theme="light"] #boardList .empty,html[data-theme="light"] #bbList .empty,html[data-theme="light"] .bm .c{color:#3d5168!important}
 </style>
+<script>try{if(localStorage.getItem('coveTheme')==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
 </head>
 <body>
+<button id="themeBtn" type="button">Light mode</button>
 <div id="avatarCustomizer">
   <div class="crStage">
     <div class="crBadge">LIVE PREVIEW</div>
@@ -672,7 +724,7 @@
     <h2>WHAT IS THIS GAME?</h2>
     <div class="lead">You fly a delivery drone across a stretch of coast and islands, land at Harmony Montessori, and bring it back. It sounds easy. Your battery disagrees.</div>
     <div class="grid">
-      <div class="card"><div class="ico">📍</div><h3>1 · YOUR REAL ADDRESS</h3><p>Type in where you actually live in Marin County. The game measures the true distance from your house to Harmony Montessori (376 Greenwood Beach Rd, Tiburon) and builds the world to match — one mile of real distance takes 30 seconds of flying.</p></div>
+      <div class="card"><div class="ico">📍</div><h3>1 · YOUR REAL ADDRESS</h3><p>Type in where you actually live in Marin County. The game measures the true distance from your house to Harmony Montessori (376 Greenwood Beach Rd, Tiburon) and builds the world to match — one mile takes about two minutes on the Air:bit 2.</p></div>
       <div class="card"><div class="ico">🚁</div><h3>2 · FLY THERE</h3><p>Take off and cross open water, forested islands, villages and farmland. Steer with W/S/A/D and the arrow keys, climb with SPACE, drop with SHIFT, and press C to switch between the chase camera and a first-person nose cam.</p></div>
       <div class="card"><div class="ico">🔋</div><h3>3 · WATCH THE BATTERY</h3><p>One charge covers roughly half your trip. The HUD shows miles remaining and your estimated range, so you always know whether you’ll make it. Run out over the water and you ditch — mission failed.</p></div>
       <div class="card"><div class="ico">🔌</div><h3>4 · RECHARGE AT HARMONY</h3><p>Land on Harmony’s pad, top the battery up, then turn around and fly home. One glowing field battery floats somewhere along the route each run — grab it for an instant free full charge.</p></div>
@@ -687,14 +739,14 @@
     <div class="grid">
       <div class="card"><div class="ico">🌲</div><h3>THE WORLD IS SOLID</h3><p>Towering pines, hills, houses, apartment blocks and sea rocks all have real collision. Clip one gently and you bounce. Hit one fast and something breaks.</p></div>
       <div class="card"><div class="ico">🐦</div><h3>BIRDS FLY AT YOUR ALTITUDE</h3><p>Flocks patrol the route and drift to whatever height you’re at — you can’t climb over them or duck under. You have to steer around or thread the formation.</p></div>
-      <div class="card"><div class="ico">🔧</div><h3>CRASHES BREAK REAL PARTS</h3><p>Real parts, real fixes: a bird chips a propeller, a belly-flop knocks a silicone bumper loose, a nose-first hit shakes the front-sensor bolts out. You fix it with the exact right part and bolt.</p></div>
+      <div class="card"><div class="ico">🔧</div><h3>CRASHES BREAK REAL PARTS</h3><p>Air:bit 2 parts: a bird chips a Gemfan prop or pulls a motor wire, a belly-flop pops a wedge, a hard hit can crack the 3 mm birch frame. You fit the part the MakeKit guide names.</p></div>
       <div class="card"><div class="ico">🛠</div><h3>YOU DO THE REPAIRS</h3><p>Broken drones fly at a crawl. Limp to the parts shop, buy the replacement, then fit it yourself: drag each screw onto the right mount on your drone and turn it tight with the arrow keys.</p></div>
     </div>
   </section>
 
   <div class="strip">
-    <div class="stat"><b>30s</b><span>OF FLYING PER MILE</span></div>
-    <div class="stat"><b>~50%</b><span>BATTERY PER LEG</span></div>
+    <div class="stat"><b>2 min</b><span>OF FLYING PER MILE</span></div>
+    <div class="stat"><b>~7 min</b><span>ON ONE AIR:BIT PACK</span></div>
     <div class="stat"><b>🪙100</b><span>PER ROUND TRIP</span></div>
     <div class="stat"><b>5</b><span>DRONES TO BUY</span></div>
     <div class="stat"><b>6</b><span>PAINT JOBS</span></div>
@@ -706,7 +758,7 @@
     <div class="lead">Simple to learn. Unforgiving to ignore.</div>
     <ol class="rules">
       <li><b>Pilot account required.</b> Register or log in every session — your coins, drones and record belong to your account.</li>
-      <li><b>One battery per leg.</b> It drains the whole flight and covers only about half the round trip. Watch the range estimate against the miles to go.</li>
+      <li><b>One Air:bit pack.</b> About seven minutes in the air. The default hop fits one way; top up at Harmony before the flight home. A long address needs the field battery too.</li>
       <li><b>Recharge on pads only.</b> Your home pad and Harmony’s pad are your lifelines. Run dry over open water and you ditch at sea.</li>
       <li><b>The round trip pays, not the halfway point.</b> Reach Harmony, top up, fly home — then bank your <b>🪙100</b>.</li>
       <li><b>Terrain wins every argument.</b> Any hit above your drone’s crash tolerance breaks a part.</li>
@@ -926,6 +978,29 @@ let customizingAvatar=false;
 const scene=new THREE.Scene();
 scene.background=new THREE.Color(0xb8d4e6);
 scene.fog=new THREE.Fog(0xb8cad0,200,850);
+let creatorFloor=null;
+function paintWorldTheme(){
+  const light=document.documentElement.dataset.theme==='light';
+  if(scene){
+    scene.background.set(duskOn?(light?0xe4d2cc:0x6f5f68):(light?0xd7eef8:0xa9bfc4));
+    if(scene.fog) scene.fog.color.set(duskOn?(light?0xe0d0cc:0x6a5a62):(light?0xd5e4ea:0xb4c6c8));
+  }
+  if(typeof creatorScene!=='undefined'&&creatorScene) creatorScene.background.set(light?0xe7f4fb:0x10283f);
+  if(creatorFloor&&creatorFloor.material) creatorFloor.material.color.set(light?0xd5e6f0:0x17364e);
+}
+function initThemeButton(){
+  const b=document.getElementById('themeBtn');
+  if(!b) return;
+  const sync=()=>{ b.textContent=document.documentElement.dataset.theme==='light'?'Dark mode':'Light mode'; paintWorldTheme(); };
+  b.addEventListener('click',()=>{
+    const next=document.documentElement.dataset.theme==='light'?'dark':'light';
+    if(next==='light') document.documentElement.dataset.theme='light';
+    else document.documentElement.removeAttribute('data-theme');
+    try{ localStorage.setItem('coveTheme', next); }catch(e){}
+    sync();
+  });
+  sync();
+}
 const camera=new THREE.PerspectiveCamera(62,innerWidth/innerHeight,0.1,1300);
 const renderer=new THREE.WebGLRenderer({
   antialias:true,
@@ -1047,9 +1122,9 @@ const COVE=new THREE.Vector3(0,0,700);
 const HOUSE_HALF=15, ROOF_Y=17;               // your home: a 2-storey loft with the launch pad on its roof
 const HARMONY=new THREE.Vector3(0,0,-1000);   // movable — real-route editions relocate the whole town
 let TRIP=COVE.distanceTo(HARMONY);            // 1700 units by default
-let MILE=1140;                              // 1 mile = 30 seconds of flying at base speed (38 u/s)
+let MILE=1140;                              // map scale kept from the old courier: 38 u/s was 30 mph, so 1 mile is still 1140 units. The Air:bit cruise (8.5 u/s) takes about 134 s per mile.
 const BOUND={x:900, zMin:-1250, zMax:950};    // zMin follows Harmony when it moves
-let DRAINF=1;                                 // battery pacing: one charge ≈ 60% one-way on any route length
+let DRAINF=1;                                 // Air:bit pack is ~7 minutes at any route length. Not stretched to fit a long address.
 
 // sea with real moving waves and sunset glint - HYPER REALISTIC
 const seaGeo=new THREE.PlaneGeometry(4200,30000,64,150);  // ocean long enough for ~36 real miles at the new scale
@@ -1746,114 +1821,106 @@ let birdCd=0;
 
 // ---------- Drone (quadcopter) - HYPER REALISTIC ----------
 function makeDrone(bodyColor,accent){
+  // MakeKit Air:bit 2. Drawn at 1 unit = 70 mm so it stays readable in the cove.
+  // VERIFIED in the MakeKit build guide: Gemfan 65 mm props, 10×20 mm coreless motors,
+  //   3 mm birch airply in a six-layer nylon stack, BBC micro:bit on the Air:bit board,
+  //   1S pouch under a red rubber band, prop-guard bows outside the blades.
+  // micro:bit PCB is commonly 51.6×42 mm (tech.microbit.org).
+  // ESTIMATE: motor centers on a 90 mm square so the 65 mm props clear each other.
+  //   Official outer frame millimetres were not reliable. A retailer size of
+  //   120×110×30 cm conflicts with a ~90 g, 65 mm-prop aircraft and is not used.
+  const mm=n=>n/70;
   const g=new THREE.Group();
-  const bodyMat=new THREE.MeshStandardMaterial({
-    color:bodyColor,
-    metalness:0.85,
-    roughness:0.25,
-    emissive:bodyColor,
-    emissiveIntensity:0.05
-  });
-  const noseMat=new THREE.MeshStandardMaterial({
-    color:accent,
-    metalness:0.75,
-    roughness:0.3,
-    emissive:accent,
-    emissiveIntensity:0.08
-  });
-  const darkMat=new THREE.MeshStandardMaterial({
-    color:0x1c222e,
-    metalness:0.45,
-    roughness:0.75,
-    emissive:0x0a0d14,
-    emissiveIntensity:0.04
-  });
-  const rotMat=new THREE.MeshStandardMaterial({
-    color:accent,
-    metalness:0.6,
-    roughness:0.4,
-    transparent:true,
-    opacity:0.85
-  });
-  const blurMat=new THREE.MeshBasicMaterial({color:accent,transparent:true,opacity:0.13,side:THREE.DoubleSide,depthWrite:false});
-  const hull=new THREE.Mesh(new THREE.BoxGeometry(1.25,0.42,2.0), bodyMat); g.add(hull);
-  const canopy=new THREE.Mesh(new THREE.BoxGeometry(0.85,0.24,1.15), noseMat); canopy.position.set(0,0.3,-0.15); g.add(canopy);
-  const batt=new THREE.Mesh(new THREE.BoxGeometry(0.78,0.3,1.25), darkMat); batt.position.set(0,-0.34,0.1); g.add(batt);
-  const gimbal=new THREE.Mesh(new THREE.SphereGeometry(0.26,10,10), darkMat); gimbal.position.set(0,-0.32,-0.95); g.add(gimbal);
-  [[-0.5,-0.65],[0.5,-0.65],[-0.5,0.75],[0.5,0.75]].forEach(p=>{
-    const leg=new THREE.Mesh(new THREE.BoxGeometry(0.1,0.55,0.1), darkMat);
-    leg.position.set(p[0],-0.55,p[1]); leg.rotation.z=p[0]>0?-0.18:0.18; g.add(leg);
-  });
-  const navL=new THREE.Mesh(new THREE.SphereGeometry(0.07,6,6), new THREE.MeshBasicMaterial({color:0xff3333})); navL.position.set(-0.55,0.05,-0.9); g.add(navL);
-  const navR=new THREE.Mesh(new THREE.SphereGeometry(0.07,6,6), new THREE.MeshBasicMaterial({color:0x33ff55})); navR.position.set(0.55,0.05,-0.9); g.add(navR);
+  const birch=new THREE.MeshStandardMaterial({color:bodyColor,roughness:0.72,metalness:0.04});
+  const noseMat=new THREE.MeshStandardMaterial({color:accent,emissive:accent,emissiveIntensity:0.65,roughness:0.35});
+  const poly=new THREE.MeshStandardMaterial({color:0xd5dde6,roughness:0.22,metalness:0.06,transparent:true,opacity:0.84});
+  const black=new THREE.MeshStandardMaterial({color:0x1a1c1f,roughness:0.55,metalness:0.25});
+  const green=new THREE.MeshStandardMaterial({color:0x1d6b42,roughness:0.42,metalness:0.18});
+  const nylon=new THREE.MeshStandardMaterial({color:0xe7e2d4,roughness:0.62});
+  const red=new THREE.MeshStandardMaterial({color:0xc0392b,roughness:0.7});
+  const pouchMat=new THREE.MeshStandardMaterial({color:0xd5dae2,roughness:0.5,metalness:0.12});
+  const white=new THREE.MeshStandardMaterial({color:0xf4f7fb,roughness:0.4});
+  for(let i=0;i<6;i++){
+    const plate=new THREE.Mesh(new THREE.BoxGeometry(mm(78), mm(3), mm(68)), birch);
+    plate.position.y=mm(1.5+i*3);
+    g.add(plate);
+  }
+  // Front is -Z, matching the rest of the cove. Guide diagram, forward at the top:
+  // front-left CW (red/blue), front-right CCW (black/white), rear-left CCW, rear-right CW.
+  const motors=[{x:-45,z:-45,spin:'cw'},{x:45,z:-45,spin:'ccw'},{x:-45,z:45,spin:'ccw'},{x:45,z:45,spin:'cw'}];
   const rotors=[];
-  [[-1.3,-1.1],[1.3,-1.1],[-1.3,1.1],[1.3,1.1]].forEach(p=>{
-    const len=Math.hypot(p[0],p[1]);
-    const arm=new THREE.Mesh(new THREE.BoxGeometry(len,0.13,0.2), bodyMat);
-    arm.position.set(p[0]/2,0.12,p[1]/2); arm.rotation.y=Math.atan2(-p[1],p[0]); g.add(arm);
-    const motor=new THREE.Mesh(new THREE.CylinderGeometry(0.17,0.2,0.4,10), darkMat); motor.position.set(p[0],0.3,p[1]); g.add(motor);
-    const guard=new THREE.Mesh(new THREE.TorusGeometry(0.88,0.05,8,24), darkMat);
-    guard.rotation.x=Math.PI/2; guard.position.set(p[0],0.42,p[1]); g.add(guard);
+  motors.forEach(m=>{
+    const len=Math.hypot(mm(m.x), mm(m.z));
+    const arm=new THREE.Mesh(new THREE.BoxGeometry(len, mm(3), mm(16)), birch);
+    arm.position.set(mm(m.x)/2, mm(6), mm(m.z)/2);
+    arm.rotation.y=Math.atan2(-mm(m.z), mm(m.x));
+    g.add(arm);
+    const wedge=new THREE.Mesh(new THREE.BoxGeometry(mm(16), mm(8), mm(16)), black);
+    wedge.position.set(mm(m.x), mm(11), mm(m.z));
+    g.add(wedge);
+    const motor=new THREE.Mesh(new THREE.CylinderGeometry(mm(5), mm(5), mm(20), 12), black);
+    motor.position.set(mm(m.x), mm(22), mm(m.z));
+    g.add(motor);
+    const guard=new THREE.Mesh(new THREE.TorusGeometry(mm(36), mm(1.15), 6, 22), black);
+    guard.rotation.x=Math.PI/2;
+    guard.position.set(mm(m.x), mm(28), mm(m.z));
+    g.add(guard);
     const rotor=new THREE.Group();
-    const b1=new THREE.Mesh(new THREE.BoxGeometry(1.55,0.035,0.13), rotMat); rotor.add(b1);
-    const b2=b1.clone(); b2.rotation.y=Math.PI/2; rotor.add(b2);
-    const blur=new THREE.Mesh(new THREE.CylinderGeometry(0.8,0.8,0.02,18), blurMat); rotor.add(blur);
-    rotor.position.set(p[0],0.5,p[1]); g.add(rotor); rotors.push(rotor);
+    const blade=new THREE.Mesh(new THREE.BoxGeometry(mm(62), mm(1.1), mm(7.5)), poly);
+    rotor.add(blade);
+    const hub=new THREE.Mesh(new THREE.CylinderGeometry(mm(3), mm(3), mm(2), 8), black);
+    rotor.add(hub);
+    rotor.position.set(mm(m.x), mm(33), mm(m.z));
+    g.add(rotor);
+    rotors.push(rotor);
   });
-  // ---- upgrade hardware, hidden until you own the tier ----
-  const steel=new THREE.MeshStandardMaterial({color:0x8d949c,metalness:0.85,roughness:0.3});
-  const plate=new THREE.MeshStandardMaterial({color:0x5a626b,metalness:0.7,roughness:0.45});
-  const rubber=new THREE.MeshStandardMaterial({color:0x15181d,roughness:0.95});
+  const pcb=new THREE.Mesh(new THREE.BoxGeometry(mm(58), mm(1.6), mm(48)), green);
+  pcb.position.y=mm(20.2);
+  g.add(pcb);
+  const bit=new THREE.Mesh(new THREE.BoxGeometry(mm(51.6), mm(1.6), mm(42)), black);
+  bit.position.y=mm(22);
+  g.add(bit);
+  for(let r=0;r<5;r++) for(let c=0;c<5;c++){
+    const on=(r===0&&c===0)||(r===2&&c===2)||(r===4&&c===4)||(r===1&&c===3);
+    const led=new THREE.Mesh(new THREE.BoxGeometry(mm(2.1), mm(0.5), mm(2.1)), on?noseMat:black);
+    led.position.set(mm(-8+c*4), mm(23.1), mm(-7+r*3.6));
+    g.add(led);
+  }
+  [[-28,-22],[28,-22],[-28,22],[28,22],[0,0]].forEach(p=>{
+    const nut=new THREE.Mesh(new THREE.CylinderGeometry(mm(2.3), mm(2.3), mm(1.8), 6), nylon);
+    nut.position.set(mm(p[0]), mm(23.4), mm(p[1]));
+    g.add(nut);
+  });
+  const pack=new THREE.Mesh(new THREE.BoxGeometry(mm(34), mm(7), mm(46)), pouchMat);
+  pack.position.set(0, mm(-4), mm(2));
+  g.add(pack);
+  const band=new THREE.Mesh(new THREE.TorusGeometry(mm(15), mm(1.2), 6, 18), red);
+  band.rotation.y=Math.PI/2;
+  band.position.set(0, mm(-4), mm(2));
+  g.add(band);
+  const plug=new THREE.Mesh(new THREE.BoxGeometry(mm(8), mm(4), mm(6)), white);
+  plug.position.set(mm(24), mm(6), mm(6));
+  g.add(plug);
   const tiers=[new THREE.Group(),new THREE.Group(),new THREE.Group(),new THREE.Group()];
-  // T1 SWIFT — aero nose cone + winglets
-  (()=>{
-    const cone=new THREE.Mesh(new THREE.ConeGeometry(0.42,0.9,10), steel);
-    cone.rotation.x=-Math.PI/2; cone.position.set(0,0.02,-1.45); tiers[0].add(cone);
-    [-1,1].forEach(sx=>{
-      const w=new THREE.Mesh(new THREE.BoxGeometry(0.5,0.06,0.34), plate);
-      w.position.set(sx*0.78,0.16,0.62); w.rotation.z=sx*0.5; tiers[0].add(w);
-    });
-  })();
-  // T2 MULE — belly cargo pod + heavy skids
-  (()=>{
-    const pod=new THREE.Mesh(new THREE.BoxGeometry(1.0,0.5,1.5), plate);
-    pod.position.set(0,-0.72,0.1); tiers[1].add(pod);
-    const hatch=new THREE.Mesh(new THREE.BoxGeometry(0.7,0.06,0.9), steel);
-    hatch.position.set(0,-0.97,0.1); tiers[1].add(hatch);
-    [-1,1].forEach(sx=>{
-      const skid=new THREE.Mesh(new THREE.BoxGeometry(0.14,0.14,2.0), rubber);
-      skid.position.set(sx*0.62,-0.92,0.05); tiers[1].add(skid);
-    });
-  })();
-  // T3 FALCON — armour plating on the arms + comms mast
-  (()=>{
-    [[-1.3,-1.1],[1.3,-1.1],[-1.3,1.1],[1.3,1.1]].forEach(p=>{
-      const arm=new THREE.Mesh(new THREE.BoxGeometry(0.55,0.1,0.34), plate);
-      arm.position.set(p[0]*0.6,0.22,p[1]*0.6); arm.rotation.y=Math.atan2(-p[1],p[0]); tiers[2].add(arm);
-    });
-    const mast=new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.05,1.1,6), steel);
-    mast.position.set(0,0.85,0.75); tiers[2].add(mast);
-    const dish=new THREE.Mesh(new THREE.SphereGeometry(0.17,8,6,0,Math.PI*2,0,Math.PI/2), steel);
-    dish.position.set(0,1.4,0.75); tiers[2].add(dish);
-  })();
-  // T4 TITAN — full roll cage, reinforced shell, twin battery bricks
-  (()=>{
-    const shell=new THREE.Mesh(new THREE.BoxGeometry(1.5,0.28,2.3), plate);
-    shell.position.set(0,0.42,0); tiers[3].add(shell);
-    [-1,1].forEach(sx=>{
-      const cage=new THREE.Mesh(new THREE.TorusGeometry(0.95,0.055,6,14,Math.PI), steel);
-      cage.rotation.y=Math.PI/2; cage.position.set(sx*0.5,0.2,0); tiers[3].add(cage);
-      const brick=new THREE.Mesh(new THREE.BoxGeometry(0.34,0.3,1.0), rubber);
-      brick.position.set(sx*0.52,-0.5,0.35); tiers[3].add(brick);
-    });
-    const bumper=new THREE.Mesh(new THREE.BoxGeometry(1.35,0.16,0.2), steel);
-    bumper.position.set(0,-0.1,-1.2); tiers[3].add(bumper);
-  })();
+  const ant=new THREE.Mesh(new THREE.CylinderGeometry(mm(0.6), mm(0.6), mm(26), 6), nylon);
+  ant.position.set(mm(32), mm(34), mm(-8));
+  tiers[0].add(ant);
+  const pod=new THREE.Mesh(new THREE.BoxGeometry(mm(36), mm(12), mm(24)), birch);
+  pod.position.set(0, mm(-14), mm(6));
+  tiers[1].add(pod);
+  const cam=new THREE.Mesh(new THREE.BoxGeometry(mm(12), mm(8), mm(8)), black);
+  cam.position.set(0, mm(14), mm(-40));
+  tiers[2].add(cam);
+  const spare=new THREE.Mesh(new THREE.BoxGeometry(mm(34), mm(7), mm(46)), pouchMat);
+  spare.position.set(0, mm(-12), mm(2));
+  tiers[3].add(spare);
   tiers.forEach(t=>{ t.visible=false; g.add(t); });
-  const light=new THREE.PointLight(accent,0.6,10); light.position.y=0.5; g.add(light);
-  return {group:g, rotors, tiers, mats:{body:bodyMat, nose:noseMat, rotor:rotMat, light:light}};
+  const light=new THREE.PointLight(accent,0.45,5);
+  light.position.y=mm(30);
+  g.add(light);
+  return {group:g, rotors, tiers, mats:{body:birch, nose:noseMat, rotor:poly, light:light}};
 }
-const player=makeDrone(0x9fb8d8,0x35d0ff);
+const player=makeDrone(0xc4a36a,0xf2c14e);
 scene.add(player.group);
 const P={pos:player.group.position, vel:new THREE.Vector3(), yaw:0, batt:100, alive:true};
 // crash-sequence state (declared here so resetPlayer can touch it during load)
@@ -1864,13 +1931,13 @@ const debris=[], smoke=[];
 // ---------- Garage: upgrades, skins & drones ----------
 const up={batt:0,motor:0,frame:0};
 const UPS=[
-  {k:'batt', name:'BATTERY', desc:'+15 battery capacity per level',                    costs:[120,220,380,600,900]},
-  {k:'motor',name:'MOTORS',  desc:'+4 top speed & stronger thrust per level',          costs:[150,260,420,650,950]},
-  {k:'frame',name:'AIRFRAME',desc:'+2 crash tolerance per level — survive harder hits',costs:[130,240,400,620,920]}
+  {k:'batt', name:'BATTERY', desc:'+15 charge per level — hangar bonus on the real 800 mAh pack', costs:[120,220,380,600,900]},
+  {k:'motor',name:'MOTORS',  desc:'A little more thrust per level — hangar bonus, not a bigger motor', costs:[150,260,420,650,950]},
+  {k:'frame',name:'AIRFRAME',desc:'A little more crash margin per level — the real frame is still 3 mm birch', costs:[130,240,400,620,920]}
 ];
 const SKINS={
   // ---- plain colours ----
-  stock:   {cat:'color', name:'STOCK',      body:0x9fb8d8, accent:0x35d0ff, cost:0},
+  stock:   {cat:'color', name:'BIRCH',      body:0xc4a36a, accent:0xf2c14e, cost:0},
   ember:   {cat:'color', name:'EMBER',      body:0x9a3a1f, accent:0xffa040, cost:150},
   emerald: {cat:'color', name:'EMERALD',    body:0x1f7a4f, accent:0x5cffb0, cost:200},
   cobalt:  {cat:'color', name:'COBALT',     body:0x1d4ed8, accent:0x93c5fd, cost:200},
@@ -1905,11 +1972,11 @@ const FX={
 };
 const ownedFX={basic:true}; let curFX='basic';
 const DRONES={
-  sparrow:{name:'SPARROW', cost:0,    desc:'The trusty starter — every pilot begins here',                        spd:0,  acc:0,  batt:0,   tough:0,  scale:[1,1,1]},
-  swift:  {name:'SWIFT',   cost:600,  desc:'+6 speed · +20 battery · +2 toughness',                              spd:6,  acc:10, batt:20,  tough:2,  scale:[0.9,0.9,1.12]},
-  mule:   {name:'MULE',    cost:900,  desc:'+10 speed · +50 battery · +5 toughness',                             spd:10, acc:18, batt:50,  tough:5,  scale:[1.25,1.12,1.2]},
-  falcon: {name:'FALCON',  cost:1500, desc:'+16 speed · +70 battery · +7 toughness — built for long hauls',      spd:16, acc:30, batt:70,  tough:7,  scale:[1.05,0.95,1.35]},
-  titan:  {name:'TITAN',   cost:2500, desc:'+22 speed · +120 battery · +12 toughness — the ultimate machine',    spd:22, acc:42, batt:120, tough:12, scale:[1.45,1.25,1.42]}
+  sparrow:{name:'SPARROW', cost:0,    desc:'Stock MakeKit Air:bit 2 — the aircraft this cove flies',            spd:0,   acc:0, batt:0,   tough:0,  scale:[1,1,1]},
+  swift:  {name:'SWIFT',   cost:600,  desc:'+0.7 speed · +20 battery · +2 toughness — hangar bonus',            spd:0.7, acc:2, batt:20,  tough:2,  scale:[0.9,0.9,1.12]},
+  mule:   {name:'MULE',    cost:900,  desc:'+1.1 speed · +50 battery · +5 toughness — hangar bonus',            spd:1.1, acc:3, batt:50,  tough:5,  scale:[1.25,1.12,1.2]},
+  falcon: {name:'FALCON',  cost:1500, desc:'+1.5 speed · +70 battery · +7 toughness — hangar bonus',            spd:1.5, acc:4, batt:70,  tough:7,  scale:[1.05,0.95,1.35]},
+  titan:  {name:'TITAN',   cost:2500, desc:'+2 speed · +120 battery · +12 toughness — hangar bonus',             spd:2.0, acc:5, batt:120, tough:12, scale:[1.45,1.25,1.42]}
 };
 const ownedDrones={sparrow:true}; let curDrone='sparrow';
 // COIN STORE — paste your Stripe Payment Link URLs into `url` to sell packs for real money.
@@ -1922,10 +1989,36 @@ const STORE_PACKS=[
 let routeInfo=null, routePending=null;
 const HARMONY_GEO={lat:37.89431, lon:-122.49288};  // Harmony Montessori, 376 Greenwood Beach Rd, Tiburon
 const hex=c=>'#'+c.toString(16).padStart(6,'0');
-const maxSpdF =()=>38+3*up.motor+DRONES[curDrone].spd;
-const accF    =()=>64+6*up.motor+DRONES[curDrone].acc;
+// Air:bit 2 flight model. The same numbers are listed in academy.js SOURCES.
+// VERIFIED, MakeKit "Airbit 2 — Building and coding" (2023 and 2024 PDFs):
+//   motors 10×20 mm coreless DC, 3.7 V. KV is not published.
+//   props Gemfan 65 mm polycarbonate.
+//   battery 1S 3.7 V 800 mAh.
+//   lift-off needs about 50–60% throttle (troubleshooting section).
+// RETAILER, not in that PDF (ETC HK and Botnroll): takeoff weight about 90 g;
+//   airborne time up to about 7 minutes.
+// NOT FOUND: KV, a measured thrust number, a measured top speed, official frame mm.
+// ESTIMATES, labeled as such:
+//   hover thrust = weight ≈ 90 gf = 0.883 N total (~0.221 N per motor).
+//   If lift-off is ~55% throttle and thrust is roughly linear (brushed motors are not
+//   perfectly linear), max thrust-to-weight ≈ 1/0.55 ≈ 1.82.
+//   Max thrust ≈ 164 gf total, ~41 gf per motor. Not a dyno measurement.
+//   Climb accel (1.82−1)×9.81 ≈ 8.0 m/s².
+//   Top speed is not published. Classroom estimate used here: 3.0 m/s (6.7 mph).
+// World scale kept from the old courier: 38 units/s was treated as 30 mph, so 1 unit = 0.353 m.
+//   3.0 m/s = 8.50 units/s. 8.0 m/s² = 22.7 units/s².
+//   Stock sparrow uses those two bases. Motor upgrades and the other frames add a small
+//   hangar bonus on top of the stock Air:bit. They are not a published MakeKit spec.
+// Battery: 100 charge lasts 420 s (the 7 minute retailer figure). DRAIN = 100/420 ≈ 0.238.
+//   DRAINF stays 1, so a long address is not given a magical bigger pack.
+//   Label energy 3.7 V × 0.8 Ah = 2.96 Wh. Seven minutes implies ~25 W average,
+//   ~6.9 A from the pack, ~1.7 A per motor. Derived from the 7 minute figure, not measured.
+//   Default Cove–Harmony is ~1700 units / 8.5 units/s ≈ 200 s, inside one 420 s pack.
+//   The round trip needs the Harmony pad. MILE stays 1140, so mile markers do not move.
+const maxSpdF =()=>8.5+0.35*up.motor+DRONES[curDrone].spd;
+const accF    =()=>23+1.2*up.motor+DRONES[curDrone].acc;
 const maxBattF=()=>100+15*up.batt+DRONES[curDrone].batt;
-const crashTol=()=>26+2*up.frame+DRONES[curDrone].tough;
+const crashTol=()=>6.5+0.45*up.frame+DRONES[curDrone].tough*0.2;
 const patCache={};
 function makePattern(kind, bodyHex, accHex){
   const key=kind+'_'+bodyHex+'_'+accHex;
@@ -2006,7 +2099,8 @@ function applySkin(id){
   player.mats.body.map=s.pat?makePattern(s.pat,s.body,s.accent):null;
   player.mats.body.needsUpdate=true;
   player.mats.nose.color.set(s.accent);
-  player.mats.rotor.color.set(s.accent);
+  player.mats.nose.emissive.set(s.accent);
+  player.mats.rotor.color.set(0xd5dde6);
   player.mats.light.color.set(s.accent);
 }
 function skinSwatch(s){
@@ -2056,9 +2150,8 @@ function applyMissionConditions(m){
   sun.intensity   = duskOn?0.42:1.0;
   sun.color.set(duskOn?0xffb070:0xfff2dc);
   hemi.intensity  = duskOn?0.34:0.72;
-  scene.fog.color.set(duskOn?0x6a5a62:0xb4c6c8);
-  scene.background.set(duskOn?0x6f5f68:0xa9bfc4);
   renderer.toneMappingExposure = duskOn?0.72:0.95;
+  paintWorldTheme();
 }
 function missionPayout(m,secs){
   const c=CARGO_TYPES[m.cargo]||CARGO_TYPES[0];
@@ -2109,57 +2202,57 @@ let camMode='third';
 // phase: 1 = fly to Harmony, 2 = return to the Cove
 let phase=1, charging=false, broken=null, ovMode='';
 let money=0, trips=0;
-// ================= REAL REPAIRS (modelled on the Robolink CoDrone EDU, user manual v3.2) =================
-// Everything here follows the manufacturer's manual:
-//  · Props: 'F' = clockwise, 'R' = counter-clockwise. Top view, front up: front-left F, front-right R,
-//    rear-left R, rear-right F. Colour does NOT mean direction — red props are just recommended at the front.
-//  · Motors: red/blue wires = clockwise, black/white wires = counter-clockwise. Motor direction must
-//    match the prop on that corner. Wires are visible under the arms.
-//  · Props come off with the propeller removal tool: fork under the hub, push the handle down like a lever.
-//    New props push straight onto the motor shaft.
-//  · Motor work starts by removing the bottom chassis; motors plug into the drone's board.
-//  · Silicone bumpers sit under the motors.
-//  · Hardware in the box: chassis bolts PB 1.4 × 5.0 mm (head Ø 2.5 mm), front-range sensor bolts
-//    PWB 1.4 × 4 × 4.5 mm, controller bolts PB 2.3 × 8 mm (those are for the controller, not the drone).
-//  · Battery goes in with the small tab facing DOWN. Never use an expanded (swollen) battery.
-// NOT in the manual (so it's a constant you can change after counting on a real drone):
-const CHASSIS_BOLTS=4;          // number of chassis bolts holding the bottom chassis on
-const SENSOR_BOLTS=2;           // the box includes 2 spare front-range sensor bolts
+// ================= AIR:BIT 2 REPAIRS (MakeKit build guide) =================
+// MakeKit, "Airbit 2 — Building and coding" (ENG 2023, and the 2024 revision):
+//  · Props: Gemfan 65 mm polycarbonate. Letters CW and CCW near the hub.
+//    Blow test: prop free on a table, blow straight down. With the clock = CW, against = CCW.
+//    Remove with pliers on the stem only. Never bend a blade.
+//  · Motors: 10×20 mm coreless, 3.7 V. KV is not in the guide.
+//    With forward at the top: CW red/blue wires on front-left and rear-right;
+//    CCW black/white on front-right and rear-left. Push the motor up into the wedge
+//    until it clicks. Cables through the notches. Plug each motor into the nearest connector.
+//  · A loose motor lead can kill that motor. The guide's usual wear parts are props and motors.
+//  · "no gyro" on the micro:bit: snug the five top nylon nuts with the 5.5 mm socket.
+//    The two countersunk nylon screws are a different part.
+//  · Battery: 1S 3.7 V 800 mAh. Big white plug into the grey connector on the Air:bit board.
+//    Pack under the red rubber band, underside, center. Charge from the Micro USB on the
+//    control board, not the micro:bit. Do not charge a damaged or punctured pack. Do not open it.
+//  · Frame: 3 mm birch airply. Six layers in the stack. Nylon M3 screws and spacers.
+// Makeblock Airblock is a different aircraft. These steps are not for that kit.
 const CORNERS={FL:{name:'front-left',spin:'cw'},FR:{name:'front-right',spin:'ccw'},RL:{name:'rear-left',spin:'ccw'},RR:{name:'rear-right',spin:'cw'}};
-const propFor=c=>CORNERS[c].spin==='cw'?'F':'R';
+const propFor=c=>CORNERS[c].spin==='cw'?'CW':'CCW';
 const motorFor=c=>CORNERS[c].spin==='cw'?'motor-cw':'motor-ccw';
-// what can break, what it costs, and the exact replacement the shop sells
 const PARTS=[
-  {kind:'prop',    name:'PROPELLER',               cost:25, real:'CoDrone EDU Set of 4 Propellers'},
-  {kind:'motor',   name:'MOTOR',                   cost:70, real:'CoDrone EDU Set of 4 Motors'},
-  {kind:'bumper',  name:'SILICONE BUMPER',         cost:10, real:'spare bumpers (in the box)'},
-  {kind:'sensor',  name:'FRONT-RANGE SENSOR BOLTS',cost:10, real:'PWB 1.4 × 4 × 4.5 mm bolts'},
-  {kind:'frame',   name:'FRAME',                   cost:45, real:'CoDrone EDU frame'},
-  {kind:'battery', name:'BATTERY',                 cost:80, real:'CoDrone EDU Power Pack'}
+  {kind:'prop',    name:'PROPELLER',        cost:25, real:'Gemfan 65 mm polycarbonate propeller'},
+  {kind:'motor',   name:'MOTOR',            cost:70, real:'10×20 mm coreless motor, 3.7 V'},
+  {kind:'wedge',   name:'MOTOR WEDGE',      cost:10, real:'frame wedge the motor clicks into'},
+  {kind:'screws',  name:'NYLON STACK NUTS', cost:10, real:'five top nylon nuts, 5.5 mm socket'},
+  {kind:'frame',   name:'FRAME',            cost:45, real:'3 mm birch airply frame'},
+  {kind:'battery', name:'BATTERY',          cost:80, real:'1S 3.7 V 800 mAh LiPo'}
 ];
 function makeBroken(kind,corner){
   const p=PARTS.find(x=>x.kind===kind)||PARTS[0];
   const c=corner||['FL','FR','RL','RR'][Math.floor(Math.random()*4)];
-  const where=(kind==='prop'||kind==='motor'||kind==='bumper')?' ('+CORNERS[c].name+')':'';
+  const where=(kind==='prop'||kind==='motor'||kind==='wedge')?' ('+CORNERS[c].name+')':'';
   let name=p.name;
-  if(kind==='prop') name='"'+propFor(c)+'" PROPELLER'+where.toUpperCase();
-  else if(kind==='motor') name=(CORNERS[c].spin==='cw'?'RED/BLUE':'BLACK/WHITE')+' MOTOR'+where.toUpperCase();
-  else if(kind==='bumper') name='SILICONE BUMPER'+where.toUpperCase();
-  else if(kind==='battery') name='BATTERY (SWOLLEN)';
+  if(kind==='prop') name='GEMFAN 65 mm '+propFor(c)+where.toUpperCase();
+  else if(kind==='motor') name=(CORNERS[c].spin==='cw'?'RED/BLUE':'BLACK/WHITE')+' 10×20 mm MOTOR'+where.toUpperCase();
+  else if(kind==='wedge') name='MOTOR WEDGE'+where.toUpperCase();
+  else if(kind==='battery') name='800 mAh PACK (DAMAGED)';
+  else if(kind==='screws') name='LOOSE NYLON STACK';
   return {kind,corner:c,name,cost:p.cost,real:p.real};
 }
-// plain-English card: what broke, where, why, and the fix
 const CAUSE_TXT={bird:'bird strike',ground:'hard landing',solid:'crash',water:'splashdown'};
 function brokenInfo(b){
   const w=CORNERS[b.corner]?CORNERS[b.corner].name:'';
   const L=propFor(b.corner), cw=CORNERS[b.corner]&&CORNERS[b.corner].spin==='cw';
   const I={
-    prop:   {ic:'🌀',what:'Chipped “'+L+'” propeller',where:w,fix:'Swap in a new “'+L+'” propeller'},
-    motor:  {ic:cw?'🔴':'⚫',what:'Dead '+(cw?'red/blue':'black/white')+' motor',where:w,fix:'Open the bottom chassis and fit a new '+(cw?'red/blue':'black/white')+' motor'},
-    bumper: {ic:'⭕',what:'Lost silicone bumper',where:'under the '+w+' motor',fix:'Press in a new bumper'},
-    sensor: {ic:'⚙',what:'Front sensor bolts shaken loose',where:'front of the drone',fix:'Fit '+SENSOR_BOLTS+' PWB 1.4 × 4 × 4.5 mm bolts'},
-    frame:  {ic:'⬛',what:'Cracked frame',where:'guards and arms',fix:'Take the props off and fit a new frame'},
-    battery:{ic:'🔋',what:'Swollen battery',where:'battery slot',fix:'Recycle it and fit a new battery'}
+    prop:   {ic:'🌀',what:'Chipped Gemfan 65 mm '+L+' prop',where:w,fix:'Pliers on the stem, then a new '+L+' prop. Do not bend the blade'},
+    motor:  {ic:cw?'🔴':'⚫',what:'Dead '+(cw?'red/blue':'black/white')+' 10×20 mm motor',where:w,fix:'Unplug the nearest connector, click in a new motor, wires through the notch'},
+    wedge:  {ic:'🔺',what:'Motor wedge popped out',where:w+' arm',fix:'Click the wedge back into the birch frame and push the motor up until it clicks'},
+    screws: {ic:'⚙',what:'Stack loose — micro:bit would say “no gyro”',where:'five top nylon nuts',fix:'Snug them with the 5.5 mm socket. Not the countersunk screws'},
+    frame:  {ic:'🪵',what:'Cracked 3 mm birch airply',where:'frame',fix:'Props off, motors unplugged, fit a new airply frame'},
+    battery:{ic:'🔋',what:'Damaged 3.7 V 800 mAh pack',where:'under the red rubber band',fix:'Do not charge or open it. Recycle it and fit a new pack'}
   }[b.kind]||{ic:'🔧',what:b.name,where:'',fix:''};
   I.cause=CAUSE_TXT[b.cause]||'';
   return I;
@@ -2167,12 +2260,12 @@ function brokenInfo(b){
 function pickBrokenPart(cause){
   const r=Math.random(), vy=P.vel.y, fwdSpd=Math.hypot(P.vel.x,P.vel.z);
   const tag=b=>{ b.cause=isWater(P.pos.x,P.pos.z)?'water':cause; return b; };
-  if(cause==='bird') return tag(makeBroken(r<0.7?'prop':'motor'));                       // blades take the hit, sometimes the motor
-  if(isWater(P.pos.x,P.pos.z)) return tag(makeBroken(r<0.6?'battery':'motor'));          // water kills batteries and motors
-  if(cause==='ground'||(-vy>fwdSpd*0.8))                                               // belly-flop
-    return tag(makeBroken(r<0.3?'bumper':r<0.6?'motor':r<0.8?'frame':'prop'));
-  if(r<0.3) return tag(makeBroken('sensor'));                                               // nose-first shakes the front sensor
-  return tag(makeBroken(r<0.65?'frame':r<0.85?'prop':'motor'));
+  if(cause==='bird') return tag(makeBroken(r<0.72?'prop':'motor'));
+  if(isWater(P.pos.x,P.pos.z)) return tag(makeBroken(r<0.6?'battery':'motor'));
+  if(cause==='ground'||(-vy>fwdSpd*0.8))
+    return tag(makeBroken(r<0.4?'wedge':r<0.7?'prop':'frame'));
+  if(r<0.22) return tag(makeBroken('screws'));
+  return tag(makeBroken(r<0.45?'frame':r<0.75?'prop':'motor'));
 }
 
 const $=id=>document.getElementById(id);
@@ -2377,7 +2470,7 @@ function afterAuth(){ if(routeInfo) openHome(); else showAddr(); }
 function setRouteWorld(miles){
   const units=Math.max(400, Math.min(28000, miles*MILE));   // the WORLD stretches: ~0.1 to ~58 real miles
   setHarmonyPos(COVE.z-units);
-  DRAINF=1700/units;                                        // one charge still covers ~60% of one leg
+  DRAINF=1;                                                 // the 800 mAh pack does not grow to fit a longer address
   spawnAllFlocks();
   resetBattPickup();
 }
@@ -4041,7 +4134,7 @@ function whereYouAre(){
   return mi.toFixed(1)+' mi from home, '+(phase===1?'on the way to Harmony':'on the way back home');
 }
 function howYouDied(cause,impact){
-  const mph=Math.max(1,Math.round((impact||P.vel.length())*30/38));   // real-drone speeds: Sparrow tops out ~30 mph, Titan ~47
+  const mph=Math.max(1,Math.round((impact||P.vel.length())*30/38));   // 38 u/s = 30 mph on the old map scale. Air:bit cruise 8.5 u/s ≈ 6.7 mph.
   const x=P.pos.x, z=P.pos.z;
   let title, what;
   if(cause==='bird'){ title='🐦 BIRD STRIKE'; what='You flew into a flock of birds at '+mph+' mph and one went straight through your rotors'; }
@@ -4099,31 +4192,29 @@ function complete(){
 }
 // ---------- the tray: tools, hardware and parts (all real, with real sizes) ----------
 const TRAY={
-  tool:       {ic:'🍴', n:'Propeller removal tool', s:'fork end goes under the hub'},
-  driver:     {ic:'🪛', n:'Screwdriver', s:'the one in the box'},
-  'bolt-chassis':{ic:'⚙', n:'Chassis bolt', s:'PB 1.4 × 5.0 mm · head Ø 2.5'},
-  'bolt-sensor': {ic:'⚙', n:'Front-range sensor bolt', s:'PWB 1.4 × 4 × 4.5 mm'},
-  'bolt-ctrl':   {ic:'⚙', n:'Controller bolt', s:'PB 2.3 × 8 mm'},
-  bumper:     {ic:'⭕', n:'Silicone bumper', s:'goes under a motor'},
-  'prop-F':   {ic:'🌀', n:'Propeller “F”', s:'clockwise · F = fast-forward'},
-  'prop-R':   {ic:'🌀', n:'Propeller “R”', s:'counter-clockwise · R = rewind'},
-  'motor-cw': {ic:'🔴', n:'Motor · red/blue wires', s:'clockwise'},
-  'motor-ccw':{ic:'⚫', n:'Motor · black/white wires', s:'counter-clockwise'},
-  frame:      {ic:'⬛', n:'Frame', s:'guards + arms'},
-  battery:    {ic:'🔋', n:'Battery', s:'small tab on one side'}
+  pliers: {ic:'🔧', n:'Small pliers', s:'grip the prop stem only — never the blade'},
+  socket: {ic:'🪛', n:'5.5 mm socket', s:'the tool that came in the Air:bit box'},
+  'screw-nylon': {ic:'⚙', n:'Nylon stack nut', s:'one of the five on top of the stack'},
+  'screw-countersunk': {ic:'⚙', n:'Countersunk nylon screw', s:'a different screw — not a stack nut'},
+  wedge: {ic:'🔺', n:'Motor wedge', s:'clicks into the birch frame'},
+  'prop-CW': {ic:'🌀', n:'Gemfan 65 mm CW', s:'clockwise · letter near the hub'},
+  'prop-CCW': {ic:'🌀', n:'Gemfan 65 mm CCW', s:'counter-clockwise · letter near the hub'},
+  'motor-cw': {ic:'🔴', n:'10×20 mm · red/blue', s:'clockwise coreless, 3.7 V'},
+  'motor-ccw': {ic:'⚫', n:'10×20 mm · black/white', s:'counter-clockwise coreless, 3.7 V'},
+  frame: {ic:'🪵', n:'3 mm birch airply', s:'the plywood frame'},
+  battery: {ic:'🔋', n:'1S 3.7 V 800 mAh', s:'white plug into the grey connector'}
 };
-const TRAY_ORDER=['tool','driver','bolt-chassis','bolt-sensor','bolt-ctrl','bumper','prop-F','prop-R','motor-cw','motor-ccw','frame','battery'];
+const TRAY_ORDER=['pliers','socket','screw-nylon','screw-countersunk','wedge','prop-CW','prop-CCW','motor-cw','motor-ccw','frame','battery'];
 function wrongPick(picked,want){
   const t=TRAY[picked].n, w=TRAY[want].n;
-  if(picked==='bolt-ctrl') return 'That’s the PB 2.3 × 8 mm controller bolt — it’s for the Smart Controller, and far too long and thick for the drone. Use the '+w.toLowerCase()+' ('+TRAY[want].s+').';
-  if(picked==='bolt-sensor'&&want==='bolt-chassis') return 'That’s a PWB 1.4 × 4 × 4.5 mm washer-head bolt — it belongs to the front-range sensor. The chassis takes PB 1.4 × 5.0 mm chassis bolts.';
-  if(picked==='bolt-chassis'&&want==='bolt-sensor') return 'That’s a PB 1.4 × 5.0 mm chassis bolt. The front-range sensor uses the PWB 1.4 × 4 × 4.5 mm washer-head bolts.';
-  if((picked==='prop-F'||picked==='prop-R')&&(want==='prop-F'||want==='prop-R'))
-    return 'Wrong propeller. This corner spins '+(want==='prop-F'?'clockwise, so it needs an “F” prop (F = fast-forward).':'counter-clockwise, so it needs an “R” prop (R = rewind).')+' Check the letter under the hub — the colour doesn’t tell you the direction.';
+  if(picked==='screw-countersunk') return 'Those two countersunk nylon screws are not the stack nuts. The micro:bit’s “no gyro” fix is the five top nuts, with the 5.5 mm socket.';
+  if((picked==='prop-CW'||picked==='prop-CCW')&&(want==='prop-CW'||want==='prop-CCW'))
+    return 'Wrong Gemfan. This corner is '+(want==='prop-CW'?'clockwise — the prop letter is CW, and the motor wires are red/blue.':'counter-clockwise — the prop letter is CCW, and the motor wires are black/white.')+' Blow on a spare on the table if you are unsure. Do not bend the blade to test it.';
   if((picked==='motor-cw'||picked==='motor-ccw')&&(want==='motor-cw'||want==='motor-ccw'))
-    return 'Wrong motor. This corner spins '+(want==='motor-cw'?'clockwise — it needs the motor with red/blue wires.':'counter-clockwise — it needs the motor with black/white wires.')+' The motor has to match the prop on that corner.';
-  if(picked==='driver'&&want==='tool') return 'A screwdriver won’t get a propeller off. Use the propeller removal tool: fork under the hub, then push the handle down like a lever.';
-  if(picked==='tool'&&want==='driver') return 'That’s the propeller removal tool. These are bolts — use the screwdriver.';
+    return 'Wrong 10×20 mm motor. This corner needs '+(want==='motor-cw'?'red/blue wires (clockwise).':'black/white wires (counter-clockwise).')+' It has to match the Gemfan on that corner.';
+  if(picked==='socket'&&want==='pliers') return 'The 5.5 mm socket will not lift a prop. Use small pliers on the stem, at the center only.';
+  if(picked==='pliers'&&want==='socket') return 'Pliers are for the prop stem. The five top nylon nuts take the 5.5 mm socket.';
+  if(picked==='socket'&&want==='screw-nylon') return 'The 5.5 mm socket is how you turn the nut. Pick the nylon stack nut first. The countersunk screws are the wrong part.';
   return 'Not the '+t.toLowerCase()+' — you need the '+w.toLowerCase()+' for this step.';
 }
 
@@ -4131,51 +4222,49 @@ function wrongPick(picked,want){
 // each step: say (instruction), item (tray item to pick, optional), hot (spot to click, optional),
 // turn ('cw' tighten / 'ccw' loosen, 4 quarter-turns with the arrow keys), view ('top'|'bottom'), fx (change the drone state)
 function stepsFor(b){
-  const S=[], c=b.corner, L=propFor(c), M=motorFor(c);
-  const batteryOut={say:'Pull the battery out first, so the motors can’t start while your fingers are near them.',hot:'battery',view:'bottom',fx:s=>{s.battery=false;}};
-  const batteryIn ={say:'Slide the battery back in — the small tab faces DOWN.',item:'battery',hot:'batt-down',view:'bottom',fx:s=>{s.battery=true;}};
-  const propOff=k=>({say:'Slide the fork of the propeller removal tool under the '+CORNERS[k].name+' propeller hub and push the handle down like a lever.',item:'tool',hot:'prop-'+k,view:'top',fx:s=>{s.prop[k]=null;}});
-  const propOn =k=>({say:'Push a new “'+propFor(k)+'” propeller straight onto the '+CORNERS[k].name+' motor shaft ('+(CORNERS[k].spin==='cw'?'clockwise':'counter-clockwise')+' corner).',item:'prop-'+propFor(k),hot:'shaft-'+k,view:'top',fx:s=>{s.prop[k]=propFor(k);}});
+  const S=[], c=b.corner, M=motorFor(c);
+  const batteryOut={say:'Unplug the big white battery plug from the grey connector on the Air:bit board. The motors must be dead before your fingers meet a prop.',hot:'plug',view:'bottom',fx:s=>{s.battery=false;}};
+  const batteryIn ={say:'Plug the white lead into the grey connector only when you mean to charge or fly. Charging uses the Micro USB on the control board, not the micro:bit.',item:'battery',hot:'plug',view:'bottom',fx:s=>{s.battery=true;}};
+  const propOff=k=>({say:'Grip the '+CORNERS[k].name+' Gemfan at the stem with small pliers and lift it off. Never bend the blade.',item:'pliers',hot:'prop-'+k,view:'top',fx:s=>{s.prop[k]=null;}});
+  const propOn =k=>({say:'Press a Gemfan 65 mm '+propFor(k)+' onto the '+CORNERS[k].name+' motor. The letter near the hub has to match this corner ('+(CORNERS[k].spin==='cw'?'clockwise, red/blue wires':'counter-clockwise, black/white wires')+').',item:'prop-'+propFor(k),hot:'shaft-'+k,view:'top',fx:s=>{s.prop[k]=propFor(k);s.damaged['prop-'+k]=0;}});
   if(b.kind==='prop'){
     S.push(batteryOut, propOff(c), propOn(c),
-      {say:'Blow gently on the new propeller. It should spin freely with no wobble.',hot:'prop-'+c,view:'top'},
+      {say:'Read the letter by the hub. If you are unsure, the blow test is on a spare lying flat: blow straight down, and see whether it turns with the clock.',hot:'prop-'+c,view:'top'},
       batteryIn);
   } else if(b.kind==='motor'){
     S.push(batteryOut, propOff(c),
-      {say:'Turn the drone over. The motor wires run under the arms.',hot:'flip',view:'top',fx:s=>{s.view='bottom';}});
-    for(let i=0;i<CHASSIS_BOLTS;i++) S.push({say:'Unscrew chassis bolt '+(i+1)+' of '+CHASSIS_BOLTS+' (turn it anticlockwise with the arrow keys).',item:'driver',hot:'cbolt-'+i,turn:'ccw',view:'bottom',fx:s=>{s.cbolt[i]=false;}});
-    S.push(
-      {say:'Lift the bottom chassis off. Now you can see the board and the motor plugs.',hot:'chassis',view:'bottom',fx:s=>{s.chassis=false;}},
-      {say:'Unplug the '+CORNERS[c].name+' motor from the board.',hot:'conn-'+c,view:'bottom',fx:s=>{s.plug[c]=false;}},
-      {say:'Pull the old motor out of the '+CORNERS[c].name+' arm.',hot:'motor-'+c,view:'bottom',fx:s=>{s.motor[c]=null;}},
-      {say:'Fit the new motor into the '+CORNERS[c].name+' arm. This corner spins '+(CORNERS[c].spin==='cw'?'clockwise — red/blue wires.':'counter-clockwise — black/white wires.'),item:M,hot:'motor-'+c,view:'bottom',fx:s=>{s.motor[c]=M;}},
-      {say:'Check the silicone bumper is seated under the motor.',hot:'bumper-'+c,view:'bottom'},
-      {say:'Route the wires along the arm and plug the motor into the board.',hot:'conn-'+c,view:'bottom',fx:s=>{s.plug[c]=true;}},
-      {say:'Put the bottom chassis back on.',hot:'chassis',view:'bottom',fx:s=>{s.chassis=true;}});
-    for(let i=0;i<CHASSIS_BOLTS;i++) S.push({say:'Chassis bolt '+(i+1)+' of '+CHASSIS_BOLTS+': pick the right bolt, put it in the hole, and tighten it clockwise. Snug, not forced.',item:'bolt-chassis',hot:'cbolt-'+i,turn:'cw',view:'bottom',fx:s=>{s.cbolt[i]=true;}});
-    S.push({say:'Turn the drone back over.',hot:'flip',view:'bottom',fx:s=>{s.view='top';}}, propOn(c),
-      {say:'Blow on the propeller — it should spin freely, no grinding, no wobble.',hot:'prop-'+c,view:'top'}, batteryIn);
-  } else if(b.kind==='bumper'){
-    S.push(batteryOut,
-      {say:'Turn the drone over.',hot:'flip',view:'top',fx:s=>{s.view='bottom';}},
-      {say:'Press a new silicone bumper into place under the '+CORNERS[c].name+' motor.',item:'bumper',hot:'bumper-'+c,view:'bottom',fx:s=>{s.bumper[c]=true;}},
-      {say:'Turn the drone back over.',hot:'flip',view:'bottom',fx:s=>{s.view='top';}},
+      {say:'Unplug the '+CORNERS[c].name+' motor from the nearest connector on the Air:bit board.',hot:'conn-'+c,view:'top',fx:s=>{s.plug[c]=false;}},
+      {say:'Pull the old 10×20 mm motor down out of the '+CORNERS[c].name+' wedge.',hot:'motor-'+c,view:'top',fx:s=>{s.motor[c]=null;}},
+      {say:'Push the new motor up into the wedge until it clicks. This corner is '+(CORNERS[c].spin==='cw'?'clockwise — red and blue wires.':'counter-clockwise — black and white wires.'),item:M,hot:'motor-'+c,view:'top',fx:s=>{s.motor[c]=M;s.damaged['motor-'+c]=0;}},
+      {say:'Lead the wires through the notch in the frame, then plug them into the nearest connector.',hot:'conn-'+c,view:'top',fx:s=>{s.plug[c]=true;}},
+      propOn(c),
+      {say:'Confirm the Gemfan letter matches the wire colors on this corner.',hot:'prop-'+c,view:'top'},
       batteryIn);
-  } else if(b.kind==='sensor'){
-    S.push(batteryOut);
-    for(let i=0;i<SENSOR_BOLTS;i++) S.push({say:'Front-range sensor bolt '+(i+1)+' of '+SENSOR_BOLTS+': pick the right bolt and tighten it clockwise.',item:'bolt-sensor',hot:'sbolt-'+i,turn:'cw',view:'top',fx:s=>{s.sbolt[i]=true;}});
-    S.push(batteryIn);
+  } else if(b.kind==='wedge'){
+    S.push(batteryOut, propOff(c),
+      {say:'Click the motor wedge back into the '+CORNERS[c].name+' corner of the birch frame.',item:'wedge',hot:'wedge-'+c,view:'top',fx:s=>{s.wedge[c]=true;}},
+      {say:'Push the 10×20 mm motor up into that wedge until it clicks.',hot:'motor-'+c,view:'top'},
+      propOn(c), batteryIn);
+  } else if(b.kind==='screws'){
+    S.push(batteryOut,
+      {say:'The micro:bit says “no gyro” when the stack is loose. Pick a nylon stack nut — not a countersunk screw — and snug all five with the 5.5 mm socket. Snug, not crushed.',item:'screw-nylon',hot:'stack',turn:'cw',view:'top',fx:s=>{s.stack=true;}},
+      batteryIn);
   } else if(b.kind==='frame'){
     S.push(batteryOut);
     for(const k of ['FL','FR','RL','RR']) S.push(propOff(k));
-    S.push({say:'Ease the cracked frame off the drone.',hot:'frame',view:'top',fx:s=>{s.frame=false;}},
-      {say:'Fit the new frame. (On the real drone this is fiddly — follow Robolink’s frame video.)',item:'frame',hot:'frame',view:'top',fx:s=>{s.frame=true;}});
+    S.push(
+      {say:'Unplug all four motors from the nearest connectors and ease the cracked 3 mm airply off.',hot:'frame',view:'top',fx:s=>{s.frame=false;s.plug.FL=s.plug.FR=s.plug.RL=s.plug.RR=false;}},
+      {say:'Fit the new 3 mm birch airply. Seat each wedge, then snug the nylon stack with the 5.5 mm socket.',item:'frame',hot:'stack',turn:'cw',view:'top',fx:s=>{s.frame=true;s.stack=true;s.plug.FL=s.plug.FR=s.plug.RL=s.plug.RR=true;}}
+    );
     for(const k of ['FL','FR','RL','RR']) S.push(propOn(k));
     S.push(batteryIn);
   } else if(b.kind==='battery'){
-    S.push({say:'Grab the swollen battery firmly and pull it fully out.',hot:'battery',view:'bottom',fx:s=>{s.battery=false;s.swollen=false;}},
-      {say:'Never charge or fly a swollen battery. Put it in the e-waste bin for safe recycling.',hot:'recycle',view:'bottom'},
-      batteryIn);
+    S.push(
+      {say:'Unplug the white lead from the grey connector and slide the pack out from under the red rubber band.',hot:'plug',view:'bottom',fx:s=>{s.battery=false;s.swollen=false;}},
+      {say:'A damaged or punctured 1S pack does not go back on charge, and it does not get opened. Put it in the battery recycling bin.',hot:'recycle',view:'bottom'},
+      {say:'Slide a new 3.7 V 800 mAh pack under the red rubber band, center, underside.',item:'battery',hot:'band',view:'bottom',fx:s=>{s.battery=true;}},
+      {say:'Plug the white lead into the grey connector. When you do charge it, use the Micro USB on the Air:bit board and stay with it.',hot:'plug',view:'bottom'}
+    );
   }
   return S;
 }
@@ -4184,80 +4273,68 @@ function stepsFor(b){
 const MPOS={FL:[78,78],FR:[222,78],RL:[78,222],RR:[222,222]};
 let bench=null;   // {b, steps, i, st, sel, turnLeft, msg}
 function benchState(b){
-  const st={view:'top',battery:true,swollen:b.kind==='battery',chassis:true,frame:true,
-    cbolt:Array(CHASSIS_BOLTS).fill(true),sbolt:Array(SENSOR_BOLTS).fill(true),
-    prop:{FL:'F',FR:'R',RL:'R',RR:'F'},motor:{FL:'motor-cw',FR:'motor-ccw',RL:'motor-ccw',RR:'motor-cw'},
-    plug:{FL:true,FR:true,RL:true,RR:true},bumper:{FL:true,FR:true,RL:true,RR:true},damaged:{}};
+  const st={view:'top',battery:true,swollen:b.kind==='battery',frame:true,stack:b.kind!=='screws',
+    prop:{FL:'CW',FR:'CCW',RL:'CCW',RR:'CW'},
+    motor:{FL:'motor-cw',FR:'motor-ccw',RL:'motor-ccw',RR:'motor-cw'},
+    plug:{FL:true,FR:true,RL:true,RR:true},
+    wedge:{FL:true,FR:true,RL:true,RR:true},
+    damaged:{}};
   if(b.kind==='prop') st.damaged['prop-'+b.corner]=1;
   if(b.kind==='motor') st.damaged['motor-'+b.corner]=1;
-  if(b.kind==='bumper') st.bumper[b.corner]=false;
-  if(b.kind==='sensor') st.sbolt=st.sbolt.map(()=>false);
+  if(b.kind==='wedge') st.wedge[b.corner]=false;
   if(b.kind==='frame') st.damaged.frame=1;
   return st;
 }
 function benchSVG(){
   const st=bench.st, step=bench.steps[bench.i]||{}, hot=step.hot, bottom=st.view==='bottom';
-  const X=x=>bottom?300-x:x;                          // bottom view: left and right swap
+  const X=x=>bottom?300-x:x;
   const glow=id=>id===hot?' class="hot" ':' ';
   const H=(id,body)=>'<g data-hot="'+id+'"'+glow(id)+'>'+body+'</g>';
   let s='<svg viewBox="0 0 300 300" width="300" height="300" style="display:block">';
-  s+='<defs><radialGradient id="bm" cx=".35" cy=".3" r="1"><stop offset="0" stop-color="#d8dbe2"/><stop offset="1" stop-color="#7a7f8c"/></radialGradient></defs>';
-  // frame (one-piece guard ring around each motor + spars)
-  const frameCol=st.frame?(st.damaged.frame?'#8a5a5a':'#e9e9ee'):'none';
-  if(st.frame) s+=H('frame','<g fill="none" stroke="'+frameCol+'" stroke-width="7" opacity=".95">'
-    +Object.values(MPOS).map(p=>'<circle cx="'+X(p[0])+'" cy="'+p[1]+'" r="56"/>').join('')+'</g>'
-    +(st.damaged.frame?'<path d="M30 60 l14 10 -6 8 16 9" stroke="#ff4a4a" stroke-width="3" fill="none"/>':''));
-  else s+=H('frame','<g fill="none" stroke="#5a5070" stroke-width="2" stroke-dasharray="6 6">'+Object.values(MPOS).map(p=>'<circle cx="'+X(p[0])+'" cy="'+p[1]+'" r="56"/>').join('')+'</g>');
-  // arms
-  s+='<g stroke="#2a2d36" stroke-width="16" stroke-linecap="round">'+Object.values(MPOS).map(p=>'<line x1="150" y1="150" x2="'+X(p[0])+'" y2="'+p[1]+'"/>').join('')+'</g>';
-  // body
-  s+='<rect x="108" y="92" width="84" height="116" rx="26" fill="#1d2028" stroke="#3a3f4c" stroke-width="2"/>';
+  const wood=st.damaged.frame?'#a36a62':'#c4a36a';
+  if(st.frame){
+    s+=H('frame','<rect x="108" y="108" width="84" height="84" rx="10" fill="'+wood+'" stroke="#8a6a3a"/>'
+      +Object.values(MPOS).map(p=>'<line x1="150" y1="150" x2="'+X(p[0])+'" y2="'+p[1]+'" stroke="'+wood+'" stroke-width="14" stroke-linecap="round"/>').join('')
+      +(st.damaged.frame?'<path d="M118 130 l18 8 -4 10 14 6" stroke="#ff4a4a" stroke-width="2" fill="none"/>':''));
+  } else s+=H('frame','<rect x="108" y="108" width="84" height="84" rx="10" fill="none" stroke="#8a6a3a" stroke-dasharray="5 4"/>');
   if(!bottom){
-    s+='<rect x="128" y="96" width="44" height="10" rx="3" fill="#0d0f14"/>';            // front-range sensor
-    st.sbolt.forEach((on,i)=>{ const bx=133+i*34; s+=H('sbolt-'+i,'<circle cx="'+bx+'" cy="101" r="5" fill="'+(on?'#c9ccd1':'#0a0a0a')+'" stroke="#888" stroke-width="1"/>'+(on?'<path d="M'+(bx-3)+' 101h6M'+bx+' 98v6" stroke="#333" stroke-width="1"/>':'')); });
-    s+='<circle cx="150" cy="190" r="6" fill="#4dffd2" opacity=".85"/>';                  // LED
-    s+='<text x="12" y="286" font-size="9" fill="#7a7f8c" font-family="monospace">TOP</text>';
-  } else {
-    // bottom chassis + bolts, or the board with motor plugs
-    if(st.chassis){
-      s+=H('chassis','<rect x="114" y="98" width="72" height="104" rx="20" fill="#2c303a" stroke="#555b68" stroke-width="2"/>');
-      st.cbolt.forEach((on,i)=>{ const p=[[124,110],[176,110],[124,190],[176,190],[150,104],[150,196]][i]||[150,150];
-        s+=H('cbolt-'+i,'<circle cx="'+X(p[0])+'" cy="'+p[1]+'" r="5" fill="'+(on?'#c9ccd1':'#0a0a0a')+'" stroke="#888" stroke-width="1"/>'+(on?'<path d="M'+(X(p[0])-3)+' '+p[1]+'h6M'+X(p[0])+' '+(p[1]-3)+'v6" stroke="#333" stroke-width="1"/>':'')); });
-      s+='<rect x="138" y="140" width="24" height="16" rx="3" fill="#111" opacity=".8"/>';   // optical flow
-    } else {
-      s+=H('chassis','<rect x="114" y="98" width="72" height="104" rx="20" fill="none" stroke="#555b68" stroke-width="2" stroke-dasharray="5 5"/>');
-      s+='<rect x="120" y="106" width="60" height="88" rx="8" fill="#0f5a3a" stroke="#1d7a4c"/>';
-      for(const k in MPOS){ const p=MPOS[k], cx=150+(X(p[0])-150)*0.28, cy=150+(p[1]-150)*0.28;
-        s+=H('conn-'+k,'<rect x="'+(cx-7)+'" y="'+(cy-5)+'" width="14" height="10" rx="2" fill="'+(st.plug[k]?'#f2efe6':'#333')+'" stroke="#999"/>'); }
+    s+='<rect x="116" y="116" width="68" height="68" rx="6" fill="#1d6b42"/>';
+    s+='<rect x="122" y="124" width="56" height="46" rx="3" fill="#1a1c1f"/>';
+    s+=H('stack','<g>'+[[128,132],[172,132],[128,164],[172,164],[150,148]].map(p=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="4.5" fill="'+(st.stack?'#e7e2d4':'none')+'" stroke="'+(st.stack?'#8a8474':'#e7e2d4')+'" stroke-width="1.4"/>').join('')+'</g>');
+    for(let r=0;r<5;r++) for(let c=0;c<5;c++){
+      const on=(r+c)%4===0;
+      s+='<rect x="'+(132+c*6)+'" y="'+(136+r*6)+'" width="3" height="3" fill="'+(on?'#f2c14e':'#333')+'"/>';
     }
-    // battery slot with tab
-    if(st.battery) s+=H('battery','<rect x="132" y="210" width="36" height="22" rx="3" fill="'+(st.swollen?'#c9a24a':'#3a5ad0')+'" stroke="#222"/>'+(st.swollen?'<ellipse cx="150" cy="221" rx="16" ry="9" fill="#e0b85a"/>':'')+'<rect x="146" y="230" width="8" height="4" fill="#ddd"/>');
-    else s+=H('battery','<rect x="132" y="210" width="36" height="22" rx="3" fill="none" stroke="#666" stroke-dasharray="4 4"/>');
-    if(!st.battery&&hot==='batt-down') s+=H('batt-down','<rect x="104" y="240" width="92" height="18" rx="5" fill="#241a3a" stroke="#6a5a90"/><text x="150" y="252" text-anchor="middle" font-size="9" fill="#e8dcf8" font-family="monospace">▼ tab facing DOWN</text>')
-      +H('batt-up','<rect x="104" y="262" width="92" height="18" rx="5" fill="#241a3a" stroke="#6a5a90"/><text x="150" y="274" text-anchor="middle" font-size="9" fill="#e8dcf8" font-family="monospace">▲ tab facing up</text>');
-    s+='<text x="12" y="286" font-size="9" fill="#7a7f8c" font-family="monospace">UNDERSIDE</text>';
+    s+='<text x="12" y="286" font-size="9" fill="#7a7f8c" font-family="monospace">TOP · micro:bit</text>';
+  } else {
+    s+='<ellipse cx="150" cy="168" rx="28" ry="16" fill="none" stroke="#c0392b" stroke-width="3"/>';
+    if(st.battery) s+=H('band','<rect x="128" y="156" width="44" height="24" rx="4" fill="'+(st.swollen?'#c9a24a':'#d5dae2')+'" stroke="#222"/>');
+    else s+=H('band','<rect x="128" y="156" width="44" height="24" rx="4" fill="none" stroke="#888" stroke-dasharray="4 3"/>');
+    s+=H('plug','<rect x="168" y="160" width="16" height="10" rx="2" fill="'+(st.battery?'#f4f7fb':'#666')+'" stroke="#999"/>'
+      +'<rect x="184" y="161" width="12" height="8" rx="1" fill="#9aa3ad"/>');
+    s+=H('usb-bit','<rect x="118" y="128" width="22" height="8" rx="2" fill="#222" stroke="#555"/><text x="129" y="124" text-anchor="middle" font-size="7" fill="#9aa" font-family="monospace">µbit USB</text>');
+    s+='<text x="12" y="286" font-size="9" fill="#7a7f8c" font-family="monospace">UNDERSIDE · rubber band</text>';
   }
-  // motors (bottom: bell + coloured wires + bumper) / props (top)
   for(const k in MPOS){
     const p=MPOS[k], x=X(p[0]), y=p[1], m=st.motor[k];
-    if(bottom){
-      const w=m==='motor-cw'?['#d12a2a','#2a5ad1']:['#111','#eee'];
-      if(m) s+='<path d="M'+x+' '+y+' L'+(150+(x-150)*0.35)+' '+(150+(y-150)*0.35)+'" stroke="'+w[0]+'" stroke-width="2.5"/><path d="M'+(x+3)+' '+(y+3)+' L'+(150+(x-150)*0.35+3)+' '+(150+(y-150)*0.35+3)+'" stroke="'+w[1]+'" stroke-width="2.5"/>';
-      s+=H('bumper-'+k,'<circle cx="'+x+'" cy="'+y+'" r="15" fill="'+(st.bumper[k]?'#1a1a1a':'none')+'" stroke="'+(st.bumper[k]?'#333':'#c44')+'" stroke-width="2" '+(st.bumper[k]?'':'stroke-dasharray="3 3"')+'/>');
-      s+=H('motor-'+k,m?'<circle cx="'+x+'" cy="'+y+'" r="9" fill="url(#bm)" stroke="'+(st.damaged['motor-'+k]?'#ff4a4a':'#555')+'" stroke-width="2"/>':'<circle cx="'+x+'" cy="'+y+'" r="9" fill="none" stroke="#666" stroke-dasharray="3 3"/>');
-    } else {
-      s+='<circle cx="'+x+'" cy="'+y+'" r="11" fill="url(#bm)" stroke="#444"/>';
+    s+=H('wedge-'+k,'<rect x="'+(x-11)+'" y="'+(y-11)+'" width="22" height="22" rx="3" fill="'+(st.wedge[k]?'#1a1c1f':'none')+'" stroke="'+(st.wedge[k]?'#333':'#c44')+'" '+(st.wedge[k]?'':'stroke-dasharray="3 2"')+'/>');
+    const wires=m==='motor-cw'?['#d12a2a','#2a5ad1']:['#111','#eee'];
+    if(m) s+='<path d="M'+x+' '+y+' L'+(150+(x-150)*0.42)+' '+(150+(y-150)*0.42)+'" stroke="'+wires[0]+'" stroke-width="2"/><path d="M'+(x+3)+' '+(y+2)+' L'+(150+(x-150)*0.42+3)+' '+(150+(y-150)*0.42+2)+'" stroke="'+wires[1]+'" stroke-width="2"/>';
+    s+=H('conn-'+k,'<rect x="'+(150+(x-150)*0.42-6)+'" y="'+(150+(y-150)*0.42-4)+'" width="12" height="8" rx="1" fill="'+(st.plug[k]?'#f2efe6':'#333')+'" stroke="#888"/>');
+    s+=H('motor-'+k, m?'<circle cx="'+x+'" cy="'+y+'" r="7" fill="#2a2e33" stroke="'+(st.damaged['motor-'+k]?'#ff4a4a':'#111')+'"/>':'<circle cx="'+x+'" cy="'+y+'" r="7" fill="none" stroke="#666" stroke-dasharray="3 2"/>');
+    if(!bottom){
       const pr=st.prop[k];
       if(pr){
-        const col=(k==='FL'||k==='FR')?'#d8352c':'#16171a', ang=pr==='F'?28:-28, dmg=st.damaged['prop-'+k];
-        s+=H('prop-'+k,'<g transform="rotate('+ang+' '+x+' '+y+')"><ellipse cx="'+x+'" cy="'+y+'" rx="44" ry="7" fill="'+col+'" opacity=".92"/>'+(dmg?'<path d="M'+(x+30)+' '+(y-7)+' l6 7 -5 6" stroke="#ffd66b" stroke-width="2.5" fill="none"/>':'')+'</g>'
-          +'<circle cx="'+x+'" cy="'+y+'" r="5" fill="#222"/><text x="'+(x+18)+'" y="'+(y+24)+'" font-size="11" font-weight="700" fill="#faff4d" font-family="monospace">'+pr+'</text>');
-      } else s+=H('shaft-'+k,'<circle cx="'+x+'" cy="'+y+'" r="16" fill="none" stroke="#faff4d" stroke-dasharray="3 3"/><circle cx="'+x+'" cy="'+y+'" r="2.5" fill="#eee"/>');
+        const dmg=st.damaged['prop-'+k];
+        s+=H('prop-'+k,'<ellipse cx="'+x+'" cy="'+y+'" rx="34" ry="5" fill="#d5dde6" opacity=".9" transform="rotate('+(pr==='CW'?24:-24)+' '+x+' '+y+')"/>'
+          +(dmg?'<path d="M'+(x+22)+' '+(y-6)+' l5 6 -4 5" stroke="#c45a12" stroke-width="2" fill="none"/>':'')
+          +'<text x="'+(x-10)+'" y="'+(y+22)+'" font-size="10" font-weight="700" fill="#122033" font-family="monospace">'+pr+'</text>');
+      } else s+=H('shaft-'+k,'<circle cx="'+x+'" cy="'+y+'" r="14" fill="none" stroke="#f2c14e" stroke-dasharray="3 2"/>');
     }
   }
   s+='<text x="150" y="16" text-anchor="middle" font-size="10" fill="#9a8ab8" font-family="monospace">▲ FRONT</text>';
   s+=H('flip','<rect x="230" y="268" width="62" height="24" rx="6" fill="#241a3a" stroke="#6a5a90"/><text x="261" y="284" text-anchor="middle" font-size="10" fill="#e8dcf8" font-family="monospace">↻ FLIP</text>');
-  if(step.hot==='recycle') s+=H('recycle','<rect x="8" y="268" width="82" height="24" rx="6" fill="#1d3a2a" stroke="#4dffd2"/><text x="49" y="284" text-anchor="middle" font-size="10" fill="#d8fff4" font-family="monospace">♻ E-WASTE</text>');
+  if(step.hot==='recycle') s+=H('recycle','<rect x="8" y="268" width="82" height="24" rx="6" fill="#1d3a2a" stroke="#4dffd2"/><text x="49" y="284" text-anchor="middle" font-size="10" fill="#d8fff4" font-family="monospace">♻ BATTERY</text>');
   return s+'</svg>';
 }
 function benchRender(){
@@ -4265,7 +4342,7 @@ function benchRender(){
   $('part').innerHTML=benchSVG();
   $('part').querySelectorAll('[data-hot]').forEach(g=>g.addEventListener('click',()=>benchClick(g.getAttribute('data-hot'))));
   const T=$('tray'); T.innerHTML='';
-  const GROUPS=[['TOOLS',['tool','driver']],['BOLTS',['bolt-chassis','bolt-sensor','bolt-ctrl']],['PARTS',['bumper','prop-F','prop-R','motor-cw','motor-ccw','frame','battery']]];
+  const GROUPS=[['TOOLS',['pliers','socket']],['HARDWARE',['screw-nylon','screw-countersunk','wedge']],['PARTS',['prop-CW','prop-CCW','motor-cw','motor-ccw','frame','battery']]];
   for(const [g,ids] of GROUPS){
     const have=ids.filter(id=>bench.tray.includes(id)); if(!have.length) continue;
     const h=document.createElement('div'); h.className='tGroup'; h.textContent=g; T.appendChild(h);
@@ -4299,7 +4376,7 @@ function benchPick(id){
 function benchClick(id){
   if(!bench||bench.turnLeft>0) return;
   const step=bench.steps[bench.i]; if(!step) return;
-  if(id!==step.hot){ if(id==='flip') return; bench.msg=(id==='batt-up'?'✋ The small tab faces DOWN, not up.':'Not there — follow the glowing outline.'); bench.err=true; if(id==='batt-up') bench.mistakes++; benchRender(); return; }
+  if(id!==step.hot){ if(id==='flip') return; bench.msg=(id==='usb-bit'?'✋ That USB socket is on the micro:bit. The 800 mAh pack charges from the Micro USB on the Air:bit board, and the white plug goes into the grey connector.':'Not there — follow the glowing outline.'); bench.err=true; if(id==='usb-bit') bench.mistakes++; benchRender(); return; }
   if(step.item&&bench.sel!==step.item){ bench.msg='First pick the '+TRAY[step.item].n.toLowerCase()+' from the tray.'; bench.err=true; benchRender(); return; }
   if(step.turn){ bench.turnLeft=4; bench.msg=''; bench.err=false; benchRender(); return; }
   benchAdvance();
@@ -4326,8 +4403,8 @@ function startBench(){
   const needs=new Set(steps.map(s=>s.item).filter(Boolean));
   // the tray always shows the look-alikes, so you have to know which one is right
   const tray=TRAY_ORDER.filter(id=>needs.has(id)
-    ||['tool','driver'].includes(id)
-    ||(id.startsWith('bolt-')&&[...needs].some(n=>n.startsWith('bolt-')))
+    ||['pliers','socket'].includes(id)
+    ||(id.startsWith('screw-')&&[...needs].some(n=>n.startsWith('screw-')))
     ||(id.startsWith('prop-')&&[...needs].some(n=>n.startsWith('prop-')))
     ||(id.startsWith('motor-')&&[...needs].some(n=>n.startsWith('motor-'))));
   bench={b:broken,steps,i:0,st:benchState(broken),sel:null,turnLeft:0,msg:'',err:false,mistakes:0,tray};
@@ -4683,7 +4760,7 @@ player.group.traverse(o=>{ if(o.isMesh&&!(o.material&&o.material.transparent)) o
 const clock=new THREE.Clock();
 let curSpd=0;
 const tmpV=new THREE.Vector3(), fwd=new THREE.Vector3();
-const DRAIN=1.1;   // better battery: one-way ≈ 49%, a real reserve — but the round trip still needs the Harmony recharge
+const DRAIN=0.238;   // 100 charge / 420 s. Air:bit retailer flight time is about 7 minutes. See the comment on maxSpdF.
 function loop(){
   requestAnimationFrame(loop);
   const dt=Math.min(clock.getDelta(),0.05);
@@ -4789,8 +4866,8 @@ function loop(){
     player.group.rotation.y=P.yaw;
     const fS=-(P.vel.x*Math.sin(P.yaw)+P.vel.z*Math.cos(P.yaw));
     const sS=P.vel.x*Math.cos(P.yaw)-P.vel.z*Math.sin(P.yaw);
-    player.group.rotation.x=THREE.MathUtils.clamp(fS*0.014,-0.45,0.45);
-    player.group.rotation.z=THREE.MathUtils.clamp(-sS*0.014,-0.4,0.4);
+    player.group.rotation.x=THREE.MathUtils.clamp(fS*0.05,-0.45,0.45);
+    player.group.rotation.z=THREE.MathUtils.clamp(-sS*0.05,-0.4,0.4);
     player.rotors.forEach((r,i)=>r.rotation.y+=dt*(30+i));
 
     // ---- pads: landing & recharge ----
@@ -5111,6 +5188,7 @@ function ensureCreator(){
   if(creatorScene) return;
   creatorScene=new THREE.Scene();
   creatorScene.background=new THREE.Color(0x10283f);
+  creatorFloor=new THREE.Mesh(new THREE.CircleGeometry(1.7,48), new THREE.MeshStandardMaterial({color:0x17364e,roughness:0.85,metalness:0.04}));
   creatorScene.add(new THREE.HemisphereLight(0xfff8f2,0xe7c2a4,0.34));
   const key=new THREE.DirectionalLight(0xfff6ea,0.28); key.position.set(1.6,4.4,3.4);
   key.castShadow=true; key.shadow.mapSize.set(1024,1024);
@@ -5118,8 +5196,8 @@ function ensureCreator(){
   key.shadow.camera.left=-3; key.shadow.camera.right=3; key.shadow.camera.top=3; key.shadow.camera.bottom=-3;
   creatorScene.add(key);
   const fill=new THREE.DirectionalLight(0xffe8d2,0.1); fill.position.set(-2.2,2.2,2.4); creatorScene.add(fill);
-  const floor=new THREE.Mesh(new THREE.CircleGeometry(1.7,48), new THREE.MeshStandardMaterial({color:0x17364e,roughness:0.85,metalness:0.04}));
-  floor.rotation.x=-Math.PI/2; floor.position.y=0.01; floor.receiveShadow=true; creatorScene.add(floor);
+  creatorFloor.rotation.x=-Math.PI/2; creatorFloor.position.y=0.01; creatorFloor.receiveShadow=true; creatorScene.add(creatorFloor);
+  paintWorldTheme();
   const ring=new THREE.Mesh(new THREE.RingGeometry(0.72,0.84,40), new THREE.MeshBasicMaterial({color:0x5eead4,side:THREE.DoubleSide}));
   ring.rotation.x=-Math.PI/2; ring.position.y=0.02; creatorScene.add(ring);
   creatorPerson=makePerson(); creatorScene.add(creatorPerson);
@@ -5132,8 +5210,8 @@ function syncCreatorDrone(){
   const s=SKINS[curSkin]||SKINS.stock;
   const built=makeDrone(s.pat?0xffffff:s.body, s.accent);
   creatorDrone=built.group;
-  creatorDrone.position.set(-1.35,1.7,0.2);
-  creatorDrone.scale.set(0.42,0.42,0.42);
+  creatorDrone.position.set(-2.05,2.15,0.2);
+  creatorDrone.scale.set(0.72,0.72,0.72);
   creatorScene.add(creatorDrone);
 }
 function stepCreator(dt,t){
@@ -5146,7 +5224,7 @@ function stepCreator(dt,t){
     if(creatorPop>0) creatorPop=Math.max(0,creatorPop-dt*1.35);
   }
   if(creatorDrone){
-    creatorDrone.position.y=1.7+Math.sin(t*2.6)*0.08;
+    creatorDrone.position.y=2.15+Math.sin(t*2.6)*0.08;
     creatorDrone.rotation.y+=dt*0.9;
   }
   creatorCam.aspect=innerWidth/innerHeight;
@@ -5204,6 +5282,7 @@ accountsDB.last=null;
 applySkin(curSkin); applyDrone(curDrone); P.batt=maxBattF(); moneyHUD();
 try{ const look=readPilotLook(); if(look){ avatarCustomization=normalizeAvatar(look); rebuildAvatars(); } }catch(e){}
 initAccount();
+initThemeButton();
 setSgMode('register');
 $('signup').style.display='flex';
 loop();

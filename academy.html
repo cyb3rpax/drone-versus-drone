@@ -75,11 +75,34 @@
     h1{font-size:26px}
     .grid,.drill{grid-template-columns:1fr}
   }
+  .notes li{margin:0 0 8px;line-height:1.5}
+  #themeBtn{position:fixed;left:14px;bottom:14px;z-index:5;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--text);font:700 12px/1 inherit;padding:10px 14px;cursor:pointer}
+  html[data-theme="light"]{--ink:#eef5fb;--glass:rgba(255,255,255,.94);--line:rgba(14,90,120,.28);--mint:#0f766e;--gold:#8a5a00;--sky:#075985;--text:#122033;--muted:#3d5168}
+  html[data-theme="light"],html[data-theme="light"] body{background:#e7f2f8;color:#122033}
+  html[data-theme="light"] .bench{background:#f7fbfe}
+  html[data-theme="light"] .chip,html[data-theme="light"] .choice,html[data-theme="light"] .act{background:#f4f8fb}
+  html[data-theme="light"] .quad .body{background:#d7e6f0}
   @media(prefers-reduced-motion:reduce){.card{animation:none}}
 </style>
+<script>try{if(localStorage.getItem('coveTheme')==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
 </head>
 <body>
+<button id="themeBtn" type="button">Light mode</button>
 <div id="app"></div>
+<script>
+(function(){
+  var b=document.getElementById('themeBtn');
+  function sync(){ b.textContent=document.documentElement.dataset.theme==='light'?'Dark mode':'Light mode'; }
+  b.addEventListener('click', function(){
+    var next=document.documentElement.dataset.theme==='light'?'dark':'light';
+    if(next==='light') document.documentElement.dataset.theme='light';
+    else document.documentElement.removeAttribute('data-theme');
+    try{ localStorage.setItem('coveTheme', next); }catch(e){}
+    sync();
+  });
+  sync();
+})();
+</script>
 <script src="academy.js"></script>
 </body>
 </html>
