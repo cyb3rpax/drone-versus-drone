@@ -8,6 +8,31 @@
   const RANKS=[[0,'Recruit'],[200,'Apprentice'],[500,'Bench tech'],[900,'Airframe tech'],[1400,'Chief of the bench']];
 
   const LESSONS=[
+    lesson('airbit','Air:bit 2','MakeKit','The aircraft this cove flies. MakeKit’s micro:bit drone, not a Makeblock Airblock.',
+      [
+        'The Air:bit 2 is MakeKit’s kit. A BBC micro:bit sits on the Air:bit control board, which has the motor drivers and the charger. Makeblock Airblock is a different product. Its parts and its numbers do not belong in this lesson.',
+        'The motors are 10×20 mm coreless DC motors, marked 3.7 V, and the guide says to replace them when they wear. The MakeKit guide does not print a KV. With the nose at the top of the diagram, clockwise motors have red and blue wires on the front-left and rear-right. Counter-clockwise motors have black and white wires on the front-right and rear-left. Push a motor up into its wedge until it clicks, lead the cable through the notch, and plug it into the nearest connector.',
+        'The props are Gemfan 65 mm polycarbonate, a CW and a CCW, with the letters near the hub. Lift one off with pliers on the stem only. Never bend a blade. A spare lying flat, blown straight down, turns with the clock if it is CW and against the clock if it is CCW.',
+        'The pack is one cell, 3.7 V, 800 mAh. The big white plug goes into the grey connector on the control board. Charge from the Micro USB on that board, not from the micro:bit. The guide says about an hour, red while charging and green when done. Unplug the pack when you are not flying. Do not charge a damaged or punctured pack, and do not open one.',
+        'The frame is 3 mm birch airply, six layers in the stack, held with nylon M3 screws and spacers. If the micro:bit says “no gyro”, snug the five top nuts with the 5.5 mm socket that came in the box. The two countersunk screws are a different part.',
+        'The guide says lift-off takes about 50–60% throttle. Retailer pages, not the PDF, list takeoff weight about 90 g and flight time up to about 7 minutes. KV, a measured thrust figure, and a measured top speed are not published. The cove’s flight model labels its estimates: hover about 90 gf, max thrust-to-weight about 1.8, climb about 8 m/s², and a classroom cruise of 3.0 m/s.'
+      ],
+      'Worked example: the front-right motor is silent',
+      [
+        'A bird leaves the front-right Gemfan chipped and that motor dead. The white plug comes out of the grey connector first. Pliers on the stem only. That corner is CCW, black and white wires. Unplug the nearest connector, pull the 10×20 mm motor out of the wedge, click a new black/white motor in, wires through the notch, plug the nearest connector, then press a Gemfan marked CCW. Read the letter before the pack goes back in.'
+      ],
+      [
+        step('Unplug the white battery plug from the grey connector','A connected pack can still spin a motor.'),
+        step('Lift the Gemfan with pliers on the stem only','The blade is not a handle. Bending it ruins the prop.'),
+        step('Match the new prop’s CW or CCW letter to that corner','Front-left and rear-right are CW. The other two are CCW.'),
+        step('Click the 10×20 mm motor into the wedge and use the nearest connector','The wire colors have to match the prop on that corner.'),
+        step('If the micro:bit says no gyro, snug the five top nylon nuts','Use the 5.5 mm socket. The countersunk screws are the wrong part.')
+      ],
+      [
+        quiz('The Air:bit 2 motors are','10×20 mm coreless, 3.7 V. The guide does not print a KV','2207 size, 2400 KV brushless','Makeblock Airblock ducted fans',0,'The build guide names 10×20 mm coreless motors at 3.7 V. KV is not in it. Airblock is a different drone.'),
+        quiz('The pack and the charger','1S 3.7 V 800 mAh. White plug into the grey connector. Charge from the control-board USB','A 4S pack on an XT60, charged from the micro:bit','Any USB pack, polarity optional',0,'The guide is specific: one cell, 800 mAh, grey connector, charger on the Air:bit board.'),
+        quiz('Which prop goes on the front-left motor?','A Gemfan 65 mm marked CW. That motor’s wires are red and blue','Whichever blade is closest. Blade color is the direction','An F prop from a quad that labels props F and R',0,'Forward at the top of the MakeKit diagram: front-left and rear-right are CW. Read the letter. Do not bend the blade.')
+      ]),
     lesson('safety','Safety first','Grounded','Battery off, props off, and a LiPo treated like it can burn.',
       [
         'A spinning prop does not look solid. It will cut skin before you can pull your hand back. On the bench, the battery comes off before your fingers go into the prop arc, onto the stack, or onto a connector you are resoldering.',
@@ -442,6 +467,10 @@
   ];
 
   const SOURCES=[
+    ['MakeKit, Air:bit 2 build guide (2024 PDF)','10×20 mm coreless motors at 3.7 V (KV is not printed), Gemfan 65 mm CW/CCW props, 1S 3.7 V 800 mAh LiPo, white plug into the grey connector, Micro USB charge on the control board, 3 mm birch airply, five top nylon nuts, red/blue wires CW and black/white CCW, lift-off about 50–60% throttle, “no gyro” means snug those five nuts.','https://www.makekit.no/wp-content/uploads/2024/04/Airbit-Building-and-coding-ENG-1.pdf'],
+    ['MakeKit, Air:bit 2 build guide (2023 PDF)','Same aircraft: six layers of birch plywood, pliers on the prop stem only, the blow test for CW/CCW, motors click into wedges, cables through the notches, each motor into the nearest connector.','https://www.makekit.no/wp-content/uploads/2023/01/Airbit-2-Building-and-coding-ENG.pdf'],
+    ['Air:bit 2 retailer listings, not the MakeKit PDF','Takeoff weight about 90 g and flight time up to about 7 minutes (ETC HK, Botnroll). The build guide does not print grams, KV, thrust, or top speed. A listed size of 120×110×30 cm does not match a 90 g aircraft with 65 mm props and is not used. Makeblock Airblock is a different drone.','https://www.etchkshop.com/products/air-bit'],
+    ['Flight numbers used in the cove','Hover estimate = 90 gf = 0.883 N. Lift-off at about 55% throttle implies max thrust-to-weight about 1.82 if thrust is roughly linear: about 164 gf, 41 gf per motor. Climb estimate (1.82−1)×9.81 ≈ 8 m/s². Top speed is not published; the game uses 3.0 m/s as a classroom estimate. 3.7 V × 0.8 Ah = 2.96 Wh. Seven minutes implies about 25 W average. Map scale stays 38 units/s = 30 mph, so cruise is 8.5 units/s and drain is 0.238 per second for a 7-minute pack. These last figures are estimates or derivations, and the code comment says so.','https://www.makekit.no/wp-content/uploads/2024/04/Airbit-Building-and-coding-ENG-1.pdf'],
     ['Betaflight Motors tab','Mixer, props-in versus props-out, and the motor-direction tool. Props off.','https://betaflight.com/docs/wiki/app/motors-tab'],
     ['Betaflight troubleshooting','Arming flags, including THROTTLE, ANGLE, CALIB, NOPREARM, and RPMFILTER.','https://betaflight.com/docs/wiki/getting-started/troubleshooting'],
     ['Betaflight, multicopter spazzing','Flight-controller orientation, prop direction, motor direction, and motor order.','https://betaflight.com/docs/wiki/guides/current/Multirotor-Spazzing-Out'],
@@ -457,6 +486,90 @@
     ['DJI Fly','Official app named by DJI for supported aircraft.','https://www.dji.com/downloads/djiapp/dji-fly']
   ];
 
+  const NOTES={
+    airbit:[
+      'Air:bit 2 is the MakeKit micro:bit kit. The flight computer is a BBC micro:bit on the Air:bit control board. Makeblock Airblock is a different aircraft.',
+      'Motors: 10×20 mm coreless, 3.7 V. The guide does not print a KV. Do not borrow a 2207 / 2400 KV number from a freestyle quad.',
+      'Direction, nose at the top: front-left and rear-right are clockwise, red and blue wires. Front-right and rear-left are counter-clockwise, black and white wires.',
+      'A motor pushes up into the wedge until it clicks. The cable goes through the notch and into the nearest connector.',
+      'Props: Gemfan 65 mm, lettered CW or CCW by the hub. Pliers on the stem only. Never bend a blade. The front-left prop is the CW one.',
+      'Battery: 1S 3.7 V 800 mAh. White plug into the grey connector. Charge from the Micro USB on the control board, not the micro:bit.',
+      'Frame: 3 mm birch airply, six layers, nylon M3 stack. “no gyro” means snug the five top nuts with the 5.5 mm socket. Countersunk screws are the wrong part.',
+      'Lift-off is about 50–60% throttle (the guide). Retailers list about 90 g and about 7 minutes. Thrust, KV, and top speed are not published. The cove estimates hover at 90 gf, max thrust-to-weight about 1.8, climb about 8 m/s², cruise 3.0 m/s, and labels those as estimates.'
+    ],
+    safety:[
+      'Before a motor test in Betaflight, remove every prop, then connect the battery. Do not drain a pack to zero volts to make it “safe.”',
+      'A swollen pack is damaged. Do not charge it, even at a lower rate, and do not puncture the foil. Recycle it at a battery drop-off.',
+      'A normal hobby LiPo stored for a few weeks should go through the charger’s Storage mode, about 3.8 V per cell, following that pack’s own sheet. Do not leave it full at 4.20 V, and do not store it at 0 V.',
+      'Carbon fiber conducts. A motor screw that reaches the windings shorts the motor. An analog video transmitter needs its antenna before it is powered.'
+    ],
+    tools:[
+      'Carbon fiber conducts electricity. A long motor screw that reaches the windings shorts that motor. It can also make a quad flip on liftoff.',
+      'Thread locker on a quad is medium blue, on metal-to-metal screws, kept out of bearings and off plastic. Red high-strength locker does not belong in a bearing or on a prop nut.',
+      'A motor with no prop on the bench gets a short slow spin so you can see direction. A long full-throttle run with no prop cooks it. Oscar Liang’s bench check is that brief spin.'
+    ],
+    diagnose:[
+      'A quad that flips the instant it lifts has a motor-order or prop-direction mismatch. A compass installed upside down does not cartwheel it off the grass, and the goggle band is a picture problem.',
+      'One motor hot, the other three only warm: that corner may have a rough bearing, a bent shaft, or a screw in the windings. The radio timer and the GPS count do not heat one motor.',
+      'OSD flag THROTTLE means the throttle stick is above min_check. Put it fully down. It is a stick check from Betaflight’s arming flags, not pit mode and not the prop set.'
+    ],
+    props:[
+      'Default Betaflight, “Motor direction is reversed” off: motors 1 and 4 clockwise, 2 and 3 counterclockwise. Motor 1 is rear-left, 2 front-left, 3 rear-right, 4 front-right. That is the props-in map.',
+      'A prop fitted upside down makes little lift. The marked face goes up. The nut being tight does not fix the airfoil.',
+      'A chipped prop on a DJI Mini 3: replace both propellers on that motor with two from the same official package. Do not fit 5-inch FPV props, and do not keep flying a chipped blade.'
+    ],
+    motors:[
+      'Feel a bad bearing with the battery off and the prop off, turning the bell by hand. Do not catch a spinning bell, and do not free it with the iron.',
+      'Motor screws use the length that cannot reach the windings. The longest screw that starts in the hole is how motors and ESCs get shorted. Leaving the screws out lets the motor leave the arm.',
+      'After a replacement motor is bolted on, props stay off and that corner is confirmed in the Motors tab. Do not punch full throttle over concrete, and do not start with a compass calibration.'
+    ],
+    escs:[
+      'DShot is digital. Check direction. Do not calibrate endpoints the way an old analog car ESC is calibrated. Endpoint calibration is for analog protocols such as standard PWM.',
+      'One motor that twitches and will not run: check that signal joint, then test it alone with the prop off. Do not reverse the battery plug with pliers, and do not switch the pack to LiHV as a test.',
+      'ESC beeps are not one chart for every ESC in the world, and they do not mean the pack is in Storage mode. Power-up tones, then usually a phrase when the ESC hears the flight controller. The chart is that ESC’s manual.'
+    ],
+    fc:[
+      'The arrow on the flight controller should point at the nose, unless you set an alignment and checked it. It does not always point at the rear. A wrong arrow can cause a flip. Betaflight’s spazzing checks start with orientation.',
+      'A saved diff all is a note for that board. Do not paste a diff from the internet onto a different target. Pin maps are part of the target.',
+      'After a fresh Betaflight 4.2-or-later flash, the motor protocol can be disabled until you choose one, and the accelerometer may need a calibration. It will not arm with no motor protocol selected. Stick arming shipped off, so it is not the recommended default.'
+    ],
+    video:[
+      'An analog video transmitter with no antenna: connect the antenna first. Transmitting with none can burn the output stage. Powering it bare does not keep it cooler, and the antenna is not a GPS part.',
+      'Camera power is the voltage printed on the camera. Do not feed every camera from the raw battery leads, and do not take camera power from the radio receiver.',
+      'A DJI air unit with no image is bound the way that unit’s manual says. The flight controller is a different computer. Do not flash Betaflight onto the air unit, and do not run an analog ESC calibration to get a picture.'
+    ],
+    frame:[
+      'Thread locker on frame screws is medium blue, on metal screws you may remove later, kept out of bearings. Red high-strength locker does not go inside a bearing, and locker does not go on the blades.',
+      'A bent arm points thrust the wrong way and adds vibration. Replace it, or straighten it only if that frame’s manual allows. Matching a bend on the opposite arm doubles the fault. It is not cosmetic.',
+      'Tightening carbon: snug. Overtightening cracks carbon. The creak is the material failing. Carbon still needs screws; it just does not want them crushed.'
+    ],
+    battery:[
+      'Full voltage of one normal LiPo cell is 4.20 V. LiHV is a different pack and a higher voltage. 5.00 V is not full, and 3.00 V is not full.',
+      'A connector you soldered yourself: confirm polarity with a meter first. Reversed polarity destroys the ESC. Connectors do not always fit only one way, and red is not ground on every brand.',
+      'Storage is about 3.8 V per cell. Use Storage mode and that pack’s sheet, which may say 3.6–3.8 V or 3.80–3.85 V. Do not leave it at 4.20 V for a month, and do not drain it to 0 V.'
+    ],
+    solder:[
+      'Solder melts on the heated pad and wire. The iron is the heat source. Melting a blob on the iron and dripping it onto a cold pad does not wet the joint, and pressing harder does not replace heat.',
+      'If the copper pad lifts, stop. The board is damaged. More heat is not the repair, and thread locker does not fill the hole.',
+      'A joint that looks fine can still crack if a crash can lever the wire. Add strain relief so the pad is not what the wire pulls against.'
+    ],
+    calibrate:[
+      'Accelerometer calibration: set the quad on a level surface, run the calibration, and do not touch it. Do not wave it through the air, and do not calibrate it while it is armed.',
+      'Compass calibration, only if a magnetometer is installed: outdoors, away from cars, rebar, and speakers. Not on the steel bench. Most freestyle quads have no compass and do not need one before they can arm.',
+      'Stick center in Betaflight is about 1500 µs at rest, with travel roughly 1000 to 2000. Center should not read 0. Endpoints matter.'
+    ],
+    firmware:[
+      'Flash the Betaflight target that matches the board in front of you. A name that is almost the same is still the wrong pin map. Random targets are not a search method.',
+      'A DJI Mini 3 is updated with DJI Fly, or DJI Assistant 2 (Consumer Drones Series), following that manual. Not with Betaflight Configurator.',
+      'A custom quad with a DJI air unit has two computers. Update the air unit with the Assistant DJI lists for it. Update the flight controller in Betaflight. One flash does not cover both, and the air unit is not the flight controller.'
+    ],
+    preflight:[
+      'Ready to arm means props checked, battery strapped, antennas clear of the props, people clear, and the switch disarmed until you mean to fly. Do not arm in a crowd to see if the props are right, and do not skip the antenna for a short hover.',
+      'This academy does not replace local flying rules. You still follow the rules where you are. Night is not automatically fine.',
+      'The arm switch stays disarmed while you carry the quad. Arm when it is on the ground and you can disarm again. Stick arming is not the safer default: Betaflight turned it off because an accidental disarm is a crash.'
+    ]
+  };
+
   function lesson(id,title,badge,blurb,teach,exampleTitle,example,steps,quiz){
     return {id,title,badge,blurb,teach,exampleTitle,example,steps,quiz};
   }
@@ -471,6 +584,7 @@
       if(ids.has(L.id)) problems.push('dup lesson '+L.id);
       ids.add(L.id);
       if(!L.steps || L.steps.length<4) problems.push('steps '+L.id);
+      if(!NOTES[L.id] || NOTES[L.id].length<3) problems.push('notes '+L.id);
       L.quiz.forEach((q,i)=>{ if(q.a<0 || q.a>=q.choices.length) problems.push('quiz '+L.id+' '+i); });
     });
     const did=new Set();
@@ -512,6 +626,8 @@
   function route(){
     const h=(location.hash||'').replace(/^#/,'');
     if(h.indexOf('lesson/')===0) return {view:'lesson', id:h.slice(7)};
+    if(h.indexOf('study/')===0) return {view:'study', id:h.slice(6)};
+    if(h==='study') return {view:'study', id:''};
     if(h.indexOf('drill/')===0) return {view:'drill', id:h.slice(6)};
     if(h==='sources') return {view:'sources'};
     if(h==='drills') return {view:'drills'};
@@ -550,6 +666,9 @@
     const rk=rankOf(st.xp);
     fill.style.width=Math.min(100, Math.round((st.xp/Math.max(rk.next,1))*100))+'%';
     bar.append(fill); app.append(bar);
+    const notes=el('a','banner'); notes.href='#study';
+    notes.append(el('strong',null,'Field notes'), el('span',null,' Read the sheet for a lesson before you take its quiz. Every question is answered in those notes.'));
+    app.append(notes);
     const banner=el('a','banner'); banner.href='#drills';
     banner.append(el('strong',null,'Mini repair bench'), el('span',null,' Five real failures. Do the safe steps in order. A dangerous step ends the attempt.'));
     app.append(banner);
@@ -565,7 +684,7 @@
     });
     app.append(grid);
     const note=el('p','srcnote');
-    note.append(document.createTextNode('Your model\'s manual wins if it disagrees. Sources: Betaflight, Oscar Liang, LiPo maker sheets, and the DJI Mini 3 manual. '));
+    note.append(document.createTextNode('Your model\'s manual wins if it disagrees. The cove flies a MakeKit Air:bit 2. Other lessons use Betaflight, Oscar Liang, LiPo maker sheets, and the DJI Mini 3 manual. '));
     const link=el('a',null,'Open the source list'); link.href='#sources'; note.append(link);
     app.append(note);
   }
@@ -605,6 +724,9 @@
     const app=chrome('lesson');
     if(!L){ app.append(el('p',null,'That lesson is not on the board.')); return; }
     app.append(el('p','kicker','LESSON'), el('h1',null,L.title), el('p','sub',L.blurb+'  Badge: '+L.badge+'.'));
+    const study=el('a','banner'); study.href='#study/'+L.id;
+    study.append(el('strong',null,'Field notes for this lesson'), el('span',null,' Read these before the quiz. The questions only ask what the notes cover.'));
+    app.append(study);
     const teach=el('div','panel'); teach.append(el('h2',null,'The idea'));
     L.teach.forEach(t=>teach.append(el('p',null,t)));
     app.append(teach);
@@ -658,6 +780,11 @@
       chips.append(chips.children[j]);
     }
     const quiz=el('div','panel'); quiz.append(el('h2',null,'Quiz'));
+    const pre=el('p',null,'');
+    pre.append(document.createTextNode('Study the '));
+    const preA=el('a',null,'field notes'); preA.href='#study/'+L.id;
+    pre.append(preA, document.createTextNode(' before you answer. Come back when you can teach the sheet to someone else.'));
+    quiz.append(pre);
     const picks={};
     L.quiz.forEach((q,qi)=>{
       const box=el('div','q'); box.dataset.a=String(q.a);
@@ -758,9 +885,41 @@
     draw(); drawActs();
   }
 
+  function renderStudy(){
+    const id=route().id;
+    const app=chrome('study');
+    if(!id){
+      app.append(el('p','kicker','FIELD NOTES'), el('h1',null,'Study before the quiz'));
+      app.append(el('p','sub','Each sheet is the source for that lesson’s questions. Read it, then open the lesson and take the quiz.'));
+      const grid=el('div','grid');
+      LESSONS.forEach(L=>{
+        const a=el('a','card'); a.href='#study/'+L.id;
+        a.append(el('span','num','NOTES'));
+        a.append(el('strong',null,L.title));
+        a.append(el('p',null,L.blurb));
+        grid.append(a);
+      });
+      app.append(grid);
+      return;
+    }
+    const L=LESSONS.filter(x=>x.id===id)[0];
+    if(!L){ app.append(el('p',null,'No field notes under that name.')); return; }
+    app.append(el('p','kicker','FIELD NOTES'), el('h1',null,L.title));
+    app.append(el('p','sub','Gather this before the quiz. The lesson link is at the bottom.'));
+    const box=el('div','panel');
+    const list=el('ul','notes');
+    (NOTES[L.id]||[]).forEach(t=>list.append(el('li',null,t)));
+    box.append(list);
+    app.append(box);
+    const go=el('a','banner'); go.href='#lesson/'+L.id;
+    go.append(el('strong',null,'Back to the lesson'), el('span',null,' Practice the order of work, then take the quiz.'));
+    app.append(go);
+  }
+
   function render(){
     const r=route();
     if(r.view==='lesson') renderLesson();
+    else if(r.view==='study') renderStudy();
     else if(r.view==='drill') renderDrill();
     else if(r.view==='drills') renderDrills();
     else if(r.view==='sources') renderSources();
