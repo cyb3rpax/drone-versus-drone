@@ -117,14 +117,14 @@
   #avatarCustomizer{display:none;position:fixed;inset:0;z-index:52;pointer-events:none}
   #avatarCustomizer .crStage{position:absolute;inset:0;pointer-events:none}
   #avatarCustomizer .crBadge{position:absolute;top:18px;left:18px;pointer-events:none;padding:8px 12px;border-radius:999px;background:var(--glass);border:1px solid var(--line);color:var(--sky);font-size:11px;letter-spacing:2px;font-weight:800}
-  #crRandom{position:absolute;left:18px;bottom:22px;pointer-events:auto;padding:12px 16px;border-radius:14px;border:1px solid var(--gold);background:rgba(246,196,83,.16);color:var(--gold);font-weight:800;cursor:pointer;font-family:inherit}
+  #crRandom{position:absolute;left:18px;bottom:68px;z-index:2;pointer-events:auto;padding:12px 16px;border-radius:14px;border:1px solid var(--gold);background:rgba(246,196,83,.16);color:var(--gold);font-weight:800;cursor:pointer;font-family:inherit}
   #crRandom:active{transform:scale(.96)}
   .crPanel{pointer-events:auto;position:absolute;top:14px;right:14px;bottom:14px;width:min(440px,calc(100% - 28px));display:flex;flex-direction:column;gap:10px;padding:16px;box-sizing:border-box;border-radius:22px;background:var(--glass);border:1px solid var(--line);color:var(--text);box-shadow:0 20px 60px rgba(0,0,0,.35);backdrop-filter:blur(10px);animation:crIn .35s ease}
   @keyframes crIn{from{transform:translateX(24px);opacity:0}to{transform:none;opacity:1}}
   .crPanel h2{margin:0;font-size:22px}
   .crPanel .avNote{margin:0;color:var(--muted);font-size:13px;line-height:1.4}
-  #crTabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
-  .crTab{flex:0 0 auto;border:1px solid transparent;background:rgba(255,255,255,.04);color:var(--muted);border-radius:999px;padding:8px 12px;font-weight:700;font-size:12px;cursor:pointer;font-family:inherit}
+  #crTabs{display:flex;gap:4px;overflow-x:auto;padding-bottom:2px}
+  .crTab{flex:0 0 auto;border:1px solid transparent;background:rgba(255,255,255,.04);color:var(--muted);border-radius:999px;padding:7px 8px;font-weight:700;font-size:11px;cursor:pointer;font-family:inherit}
   .crTab.on{color:#04222a;background:var(--mint);border-color:var(--mint)}
   #crGrid{flex:1;overflow:auto;display:flex;flex-direction:column;gap:12px;padding-right:2px}
   .crLabel{font-size:11px;letter-spacing:1.5px;color:var(--sky);font-weight:800;margin-bottom:6px}
@@ -142,10 +142,37 @@
   #avActions button{flex:1;border:none;border-radius:14px;padding:12px 10px;font-weight:800;cursor:pointer;font-family:inherit}
   #avResetBtn{background:rgba(255,255,255,.08);color:var(--text)}
   #avSaveBtn{background:linear-gradient(90deg,#14b8a6,#22d3ee);color:#042028}
+  #avatarCustomizer{background:radial-gradient(900px 520px at 28% 12%, rgba(125,211,252,.22), transparent 58%), linear-gradient(180deg,#16324a 0%, #0c1a2b 100%)}
+  html[data-theme="light"] #avatarCustomizer{background:radial-gradient(900px 520px at 28% 10%, rgba(255,255,255,.85), transparent 55%), linear-gradient(180deg,#e7f4fb 0%, #d5e6f0 100%)}
+  .pilotStack{display:flex;align-items:flex-end;justify-content:center;gap:1%}
+  .pilotStack .pilotFrame{position:relative;height:100%;aspect-ratio:512/683;flex:0 0 auto}
+  .pilotStack .layer{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+  .pilotStack .pilotDrone{height:42%;width:auto;max-width:38%;object-fit:contain;align-self:center;filter:drop-shadow(0 12px 14px rgba(0,0,0,.28));animation:droneFloat 2.6s ease-in-out infinite}
+  @keyframes droneFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  #crPilot{position:absolute;left:16px;right:468px;top:56px;bottom:70px;transform-origin:50% 80%}
+  #crPilot.cheer .pilotFrame{animation:pilotCheer .9s ease}
+  @keyframes pilotCheer{0%{transform:translateY(0)}30%{transform:translateY(-16px) scale(1.03)}60%{transform:translateY(0)}80%{transform:translateY(-7px)}100%{transform:none}}
+  #hubPilotCard{display:flex;align-items:center;gap:14px;margin:10px 0 12px;padding:8px 12px;border-radius:16px;border:1px solid var(--line);background:rgba(125,211,252,.08)}
+  #hubPilotCard .pilotStack{height:220px;width:300px}
+  #hubPilotLine{font-size:13px;font-weight:700;color:var(--text);line-height:1.35}
+  #hudPilot{position:absolute;left:16px;bottom:46px;height:128px;width:200px;padding:4px 6px;border-radius:16px;background:var(--glass);border:1px solid var(--line);pointer-events:none;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+  .crTiles.layers{grid-template-columns:repeat(3,1fr)}
+  .crTile.layerTile{min-height:0;padding:5px;justify-content:flex-start}
+  .crTile .thumb{position:relative;width:100%;aspect-ratio:512/683;border-radius:10px;overflow:hidden;background:rgba(8,20,32,.28)}
+  .crTile .thumb.drone{aspect-ratio:1}
+  .crTile .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+  .crTile .thumb.head img{object-fit:cover;transform:scale(2.55);transform-origin:50% 6%}
+  .crTile .thumb img.base{opacity:.38}
+  .crTile .noneMark{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;letter-spacing:.4px;color:var(--muted)}
   @media(max-width:800px){
     .crPanel{top:auto;left:8px;right:8px;bottom:8px;width:auto;max-height:58vh}
     #crRandom{bottom:auto;top:12px}
     .crTiles{grid-template-columns:repeat(4,1fr)}
+    .crTiles.layers{grid-template-columns:repeat(3,1fr)}
+    #crPilot{left:8px;right:8px;top:52px;bottom:52vh}
+    #hudPilot{height:96px;width:150px;bottom:12px}
+    #hubPilotCard{flex-direction:column;align-items:flex-start}
+    #hubPilotCard .pilotStack{height:180px;width:240px}
   }
   #chatBox{position:fixed;right:14px;bottom:14px;z-index:50;font-family:'Segoe UI',Arial,sans-serif;display:none}
   #chatToggle{position:relative;padding:9px 14px;border-radius:10px;border:1px solid #ff2d95;background:rgba(14,8,28,.9);color:#ffd0ea;font-size:12px;font-weight:700;letter-spacing:1px;cursor:pointer;box-shadow:0 0 16px rgba(255,45,149,.35)}
@@ -676,11 +703,20 @@ html[data-theme="light"] #boardList .empty,html[data-theme="light"] #bbList .emp
 <div id="avatarCustomizer">
   <div class="crStage">
     <div class="crBadge">LIVE PREVIEW</div>
+    <div id="crPilot" class="pilotStack">
+      <div class="pilotFrame">
+        <img class="layer" data-layer="base" alt="" src="assets/pilot-layers/base-body.png">
+        <img class="layer" data-layer="outfit" alt="">
+        <img class="layer" data-layer="hair" alt="">
+        <img class="layer" data-layer="hat" alt="">
+      </div>
+      <img class="pilotDrone" data-layer="drone" alt="">
+    </div>
     <button id="crRandom" type="button">🎲 RANDOMIZE</button>
   </div>
   <aside class="crPanel">
     <h2>Create your pilot</h2>
-    <p class="avNote">One step at a time. Tap a tile and watch the preview pop.</p>
+    <p class="avNote">Stack a painted pilot: hair, outfit, hat, and an Air:bit 2 hovering beside you.</p>
     <div id="crTabs"></div>
     <div id="crGrid"></div>
     <div id="crMsg"></div>
@@ -710,6 +746,15 @@ html[data-theme="light"] #boardList .empty,html[data-theme="light"] #bbList .emp
   <canvas id="map" width="150" height="220"></canvas>
   <div id="mapkey">▲ you<br><span style="color:#5cb8ff">▦</span> Home &nbsp;<span style="color:#7bffb8">▦</span> Harmony</div>
   <div id="controls">W/S move · A/D strafe · ◀ ▶ or Q/E turn · SPACE up · SHIFT down · <b style="color:#8fd4ff">C = 1st/3rd person</b> · land on a pad to recharge</div>
+  <div id="hudPilot" class="pilotStack" aria-label="Your pilot">
+    <div class="pilotFrame">
+      <img class="layer" data-layer="base" alt="" src="assets/pilot-layers/base-body.png">
+      <img class="layer" data-layer="outfit" alt="">
+      <img class="layer" data-layer="hair" alt="">
+      <img class="layer" data-layer="hat" alt="">
+    </div>
+    <img class="pilotDrone" data-layer="drone" alt="">
+  </div>
 </div>
 <div id="splash">
   <div class="hero">
@@ -823,6 +868,21 @@ html[data-theme="light"] #boardList .empty,html[data-theme="light"] #bbList .emp
   <a href="#guide" style="float:right;margin:4px 8px 0 0;padding:5px 12px;border-radius:7px;border:1px solid rgba(18,180,142,.35);background:rgba(18,180,142,.1);color:#0c6e58;font-size:10px;letter-spacing:1px;text-decoration:none">◀ SITE</a>
   <h1>DRONE COURIER: MARIN</h1>
   <div id="homeSub">Drone courier of the archipelago · fly the round trip, earn Drone Coins, build your fleet</div>
+  <div id="hubPilotCard">
+    <div class="pilotStack">
+      <div class="pilotFrame">
+        <img class="layer" data-layer="base" alt="" src="assets/pilot-layers/base-body.png">
+        <img class="layer" data-layer="outfit" alt="">
+        <img class="layer" data-layer="hair" alt="">
+        <img class="layer" data-layer="hat" alt="">
+      </div>
+      <img class="pilotDrone" data-layer="drone" alt="">
+    </div>
+    <div>
+      <div class="hbLbl">YOUR PILOT</div>
+      <div id="hubPilotLine">Flight Jacket · Swoop · Goggles</div>
+    </div>
+  </div>
   <div id="coinBig">🪙 0 DRONE COINS</div>
   <div id="homeTrips"></div>
   <div id="newsBox"></div>
@@ -970,7 +1030,11 @@ const AVATAR_DEFAULTS={
   bottomColor:0x2d3854,
   shoesColor:0x1a1a1a,
   headwear:'goggles',
-  headwearColor:0x2de0ff
+  headwearColor:0x2de0ff,
+  hair:'swoop',
+  outfit:'flight-jacket',
+  hat:'goggles',
+  drone:'airbit2-original'
 };
 let avatarCustomization=JSON.parse(JSON.stringify(AVATAR_DEFAULTS));
 let customizingAvatar=false;
@@ -4180,6 +4244,7 @@ async function loadNews(){
   }catch(e){}
 }
 function renderHome(){
+  paintPilotPortraits();
   syncBuilderMiles();
   renderDest();
   renderBase();
@@ -5206,6 +5271,9 @@ function normalizeAvatar(src){
       if(isFinite(n)) out[k]=n&0xffffff;
     }else out[k]=String(src[k]);
   }
+  ['hair','outfit','hat','drone'].forEach(kind=>{
+    if(!pilotLayerOk(kind, out[kind])) out[kind]=AVATAR_DEFAULTS[kind];
+  });
   return out;
 }
 function colorHex(n){ return '#'+((Number(n)||0)&0xffffff).toString(16).padStart(6,'0'); }
@@ -5248,14 +5316,132 @@ function rebuildAvatars(){
     syncCreatorDrone();
   }
 }
-let creatorScene=null, creatorCam=null, creatorPerson=null, creatorDrone=null, creatorPop=0, creatorTab='body';
+const PILOT_LAYER_ROOT='assets/pilot-layers/';
+const PILOT_LAYERS={
+  hair:[
+    {slug:'afro-puffs',label:'Afro Puffs',file:'hair/afro-puffs.png'},
+    {slug:'buzz-cut',label:'Buzz Cut',file:'hair/buzz-cut.png'},
+    {slug:'curly-bob',label:'Curly Bob',file:'hair/curly-bob.png'},
+    {slug:'locs',label:'Locs',file:'hair/locs.png'},
+    {slug:'long-straight-black',label:'Long Straight Black',file:'hair/long-straight-black.png'},
+    {slug:'long-wavy',label:'Long Wavy',file:'hair/long-wavy.png'},
+    {slug:'mohawk',label:'Mohawk',file:'hair/mohawk.png'},
+    {slug:'ponytail-braids',label:'Ponytail Braids',file:'hair/ponytail-braids.png'},
+    {slug:'red-pigtails',label:'Red Pigtails',file:'hair/red-pigtails.png'},
+    {slug:'side-swept-silver',label:'Side Swept Silver',file:'hair/side-swept-silver.png'},
+    {slug:'spiky-blue',label:'Spiky Blue',file:'hair/spiky-blue.png'},
+    {slug:'swoop',label:'Swoop',file:'hair/swoop.png'},
+    {slug:'twin-buns',label:'Twin Buns',file:'hair/twin-buns.png'}
+  ],
+  outfit:[
+    {slug:'arctic-parka',label:'Arctic Parka',file:'outfit/arctic-parka.png'},
+    {slug:'desert-scout',label:'Desert Scout',file:'outfit/desert-scout.png'},
+    {slug:'explorer-vest',label:'Explorer Vest',file:'outfit/explorer-vest.png'},
+    {slug:'flight-jacket',label:'Flight Jacket',file:'outfit/flight-jacket.png'},
+    {slug:'lab-coat-engineer',label:'Lab Coat Engineer',file:'outfit/lab-coat-engineer.png'},
+    {slug:'mechanic-overalls',label:'Mechanic Overalls',file:'outfit/mechanic-overalls.png'},
+    {slug:'neon-cyber-jacket',label:'Neon Cyber Jacket',file:'outfit/neon-cyber-jacket.png'},
+    {slug:'racing-jacket',label:'Racing Jacket',file:'outfit/racing-jacket.png'},
+    {slug:'rain-poncho',label:'Rain Poncho',file:'outfit/rain-poncho.png'},
+    {slug:'sky-captain-coat',label:'Sky Captain Coat',file:'outfit/sky-captain-coat.png'},
+    {slug:'sky-flight-suit-cape',label:'Sky Flight Suit Cape',file:'outfit/sky-flight-suit-cape.png'},
+    {slug:'stealth-night-suit',label:'Stealth Night Suit',file:'outfit/stealth-night-suit.png'},
+    {slug:'team-jersey',label:'Team Jersey',file:'outfit/team-jersey.png'}
+  ],
+  hat:[
+    {slug:'bandana',label:'Bandana',file:'hat/bandana.png'},
+    {slug:'baseball-cap',label:'Baseball Cap',file:'hat/baseball-cap.png'},
+    {slug:'beanie',label:'Beanie',file:'hat/beanie.png'},
+    {slug:'cat-ears',label:'Cat Ears',file:'hat/cat-ears.png'},
+    {slug:'cowboy-hat',label:'Cowboy Hat',file:'hat/cowboy-hat.png'},
+    {slug:'goggles',label:'Goggles',file:'hat/goggles.png'},
+    {slug:'headset-mic',label:'Headset Mic',file:'hat/headset-mic.png'},
+    {slug:'helmet-visor',label:'Helmet Visor',file:'hat/helmet-visor.png'},
+    {slug:'propeller-crown',label:'Propeller Crown',file:'hat/propeller-crown.png'},
+    {slug:'ranger-hat',label:'Ranger Hat',file:'hat/ranger-hat.png'},
+    {slug:'starry-hood',label:'Starry Hood',file:'hat/starry-hood.png'}
+  ],
+  drone:[
+    {slug:'airbit2-original',label:'Airbit2 Original',file:'drone/airbit2-original.png'},
+    {slug:'birch-blue',label:'Birch Blue',file:'drone/birch-blue.png'},
+    {slug:'black-orange',label:'Black Orange',file:'drone/black-orange.png'},
+    {slug:'camo-green',label:'Camo Green',file:'drone/camo-green.png'},
+    {slug:'clear-acrylic',label:'Clear Acrylic',file:'drone/clear-acrylic.png'},
+    {slug:'galaxy-purple',label:'Galaxy Purple',file:'drone/galaxy-purple.png'},
+    {slug:'gold',label:'Gold',file:'drone/gold.png'},
+    {slug:'red-yellow',label:'Red Yellow',file:'drone/red-yellow.png'},
+    {slug:'white-green',label:'White Green',file:'drone/white-green.png'}
+  ]
+};
+function pilotLayerOk(kind, slug){
+  if(kind==='hat' && slug==='none') return true;
+  const list=PILOT_LAYERS[kind]||[];
+  return list.some(item=>item.slug===slug);
+}
+function pilotLayerFile(kind, slug){
+  if(!pilotLayerOk(kind, slug) || slug==='none') return '';
+  const item=PILOT_LAYERS[kind].find(x=>x.slug===slug);
+  return item?PILOT_LAYER_ROOT+item.file:'';
+}
+function pilotLayerLabel(kind, slug){
+  if(kind==='hat' && slug==='none') return 'No hat';
+  const item=(PILOT_LAYERS[kind]||[]).find(x=>x.slug===slug);
+  return item?item.label:slug;
+}
+function paintStack(root){
+  if(!root) return;
+  const av=avatarCustomization;
+  ['outfit','hair','hat','drone'].forEach(kind=>{
+    const img=root.querySelector('[data-layer="'+kind+'"]');
+    if(!img) return;
+    const src=pilotLayerFile(kind, av[kind]);
+    if(src){ if(img.getAttribute('src')!==src) img.src=src; img.hidden=false; img.style.display=''; img.alt=pilotLayerLabel(kind, av[kind]); }
+    else { img.removeAttribute('src'); img.hidden=true; img.style.display='none'; img.alt=''; }
+  });
+  const base=root.querySelector('[data-layer="base"]');
+  if(base && !base.getAttribute('src')) base.src=PILOT_LAYER_ROOT+'base-body.png';
+}
+function paintPilotPortraits(){
+  document.querySelectorAll('.pilotStack').forEach(paintStack);
+  const line=document.getElementById('hubPilotLine');
+  if(line){
+    const av=avatarCustomization;
+    line.textContent=[av.outfit, av.hair, av.hat, av.drone].map((slug,i)=>pilotLayerLabel(['outfit','hair','hat','drone'][i], slug)).join(' · ');
+  }
+}
+function layerThumb(kind, slug){
+  const frame=document.createElement('span');
+  frame.className='thumb'+(kind==='drone'?' drone':kind==='outfit'?'':' head');
+  if(kind!=='drone'){
+    const b=document.createElement('img');
+    b.className='base'; b.alt=''; b.src=PILOT_LAYER_ROOT+'base-body.png';
+    frame.appendChild(b);
+  }
+  if(slug && slug!=='none'){
+    const img=document.createElement('img');
+    img.alt=pilotLayerLabel(kind, slug);
+    img.src=pilotLayerFile(kind, slug);
+    frame.appendChild(img);
+  }else{
+    const none=document.createElement('span');
+    none.className='noneMark'; none.textContent='None';
+    frame.appendChild(none);
+  }
+  return frame;
+}
+function popPilotPreview(cheer){
+  const row=document.getElementById('crPilot');
+  if(!row) return;
+  row.classList.remove('cheer');
+  void row.offsetWidth;
+  if(cheer) row.classList.add('cheer');
+}
+let creatorScene=null, creatorCam=null, creatorPerson=null, creatorDrone=null, creatorPop=0, creatorTab='hair';
 const CREATOR_TABS=[
-  {id:'body',n:'Body'},
-  {id:'hair',n:'Hair'},
-  {id:'outfit',n:'Outfit'},
-  {id:'hats',n:'Hats'},
-  {id:'face',n:'Face'},
-  {id:'drone',n:'Drone'}
+  {id:'hair',n:'Hair (13)'},
+  {id:'outfit',n:'Outfit (13)'},
+  {id:'hat',n:'Hat (11 + None)'},
+  {id:'drone',n:'Air:bit 2 Drone (9)'}
 ];
 const TONE=[
   ['Porcelain',0xffe0cc],['Peach',0xf3c3a4],['Golden',0xe0a56a],['Tan',0xc68642],
@@ -5269,45 +5455,14 @@ function writePilotLook(){ try{ localStorage.setItem('covePilotLook', JSON.strin
 function persistAvatar(){ writePilotLook(); if(account) saveGame(); }
 function toneTiles(list){ return list.map(([n,c])=>({id:c,name:n,swatch:c})); }
 function creatorGroups(tab){
-  const av=avatarCustomization;
-  if(tab==='body') return [
-    {title:'Skin tone', key:'skinTone', tiles:toneTiles(TONE)},
-    {title:'Body shape', key:'faceShape', tiles:[{id:'normal',name:'Oval',emoji:'🙂'},{id:'round',name:'Round',emoji:'😊'},{id:'square',name:'Square',emoji:'😐'}]}
-  ];
-  if(tab==='hair') return [
-    {title:'Hair style', key:'hairStyle', tiles:[
-      {id:'short',name:'Short',emoji:'✂️'},{id:'long',name:'Long',emoji:'💇'},{id:'ponytail',name:'Pony',emoji:'🎀'},{id:'bun',name:'Bun',emoji:'🍩'},{id:'bald',name:'Bald',emoji:'✨'}
-    ]},
-    {title:'Hair color', key:'hairColor', tiles:toneTiles(HAIR_COLS)}
-  ];
-  if(tab==='outfit') return [
-    {title:'Top', key:'topStyle', tiles:[{id:'shirt',name:'Shirt',emoji:'👕'},{id:'jacket',name:'Jacket',emoji:'🧥'},{id:'tank',name:'Tank',emoji:'🎽'}]},
-    {title:'Top color', key:'topColor', tiles:toneTiles(CLOTH_COLS)},
-    {title:'Bottom', key:'bottomStyle', tiles:[{id:'pants',name:'Pants',emoji:'👖'},{id:'shorts',name:'Shorts',emoji:'🩳'},{id:'skirt',name:'Skirt',emoji:'👗'}]},
-    {title:'Bottom color', key:'bottomColor', tiles:toneTiles(CLOTH_COLS)},
-    {title:'Shoes', key:'shoesColor', tiles:toneTiles([['Black',0x1a1a1a],['White',0xf2f2f2],['Red',0xc0392b],['Blue',0x1d4e89],['Tan',0xb08968],['Mint',0x1fa87a]])}
-  ];
-  if(tab==='hats') return [
-    {title:'Hat or accessory', key:'headwear', tiles:[
-      {id:'none',name:'None',emoji:'🚫'},{id:'goggles',name:'Goggles',emoji:'🥽'},{id:'cap',name:'Cap',emoji:'🧢'},{id:'headband',name:'Band',emoji:'🎀'}
-    ]},
-    {title:'Accessory color', key:'headwearColor', tiles:toneTiles([['Cyan',0x2de0ff],['Mint',0x1fa87a],['Gold',0xd4a017],['Pink',0xff5fa2],['White',0xf4f1ea],['Night',0x2a2d33]])}
-  ];
-  if(tab==='face') return [
-    {title:'Eyes', key:'eyeColor', tiles:toneTiles(EYE_COLS)},
-    {title:'Eyebrows', key:'eyebrowStyle', tiles:[{id:'thin',name:'Thin',emoji:'〰️'},{id:'normal',name:'Normal',emoji:'😑'},{id:'thick',name:'Thick',emoji:'🤨'}]},
-    {title:'Nose', key:'noseSize', tiles:[{id:'small',name:'Small',emoji:'·'},{id:'normal',name:'Medium',emoji:'●'},{id:'large',name:'Large',emoji:'⬤'}]},
-    {title:'Mouth', key:'mouthSize', tiles:[{id:'small',name:'Small',emoji:'‿'},{id:'normal',name:'Medium',emoji:'◡'},{id:'large',name:'Wide',emoji:'⌣'}]},
-    {title:'Facial hair', key:'facialHair', tiles:[{id:'none',name:'None',emoji:'🙂'},{id:'mustache',name:'Stache',emoji:'👨'},{id:'goatee',name:'Goatee',emoji:'🧔'},{id:'beard',name:'Beard',emoji:'🧔'}]},
-    {title:'Facial hair color', key:'facialHairColor', tiles:toneTiles(HAIR_COLS)}
-  ];
-  return [
-    {title:'Airframe', key:'drone', kind:'drone', tiles:Object.keys(DRONES).map(id=>({id, name:DRONES[id].name, emoji:'🚁', locked:!ownedDrones[id], sub:ownedDrones[id]?(curDrone===id?'FLYING':'OWNED'):('🪙'+DRONES[id].cost)}))},
-    {title:'Paint', key:'paint', kind:'skin', tiles:Object.keys(SKINS).map(id=>({id, name:SKINS[id].name, swatch:SKINS[id].body, locked:!ownedSkins[id], sub:ownedSkins[id]?(curSkin===id?'ON':'OWNED'):('🪙'+SKINS[id].cost)}))}
-  ];
+  const kind=tab==='hat'?'hat':tab==='drone'?'drone':tab==='outfit'?'outfit':'hair';
+  const tiles=(kind==='hat'?[{id:'none',name:'None'}]:[]).concat(PILOT_LAYERS[kind].map(item=>({id:item.slug,name:item.label})));
+  const title=kind==='hair'?'Hair':kind==='outfit'?'Outfit':kind==='hat'?'Hat':'Air:bit 2';
+  return [{title:title, key:kind, kind:'layer', layer:kind, tiles:tiles}];
 }
 function renderCreator(){
   const tabs=$('crTabs'); if(!tabs) return;
+  paintPilotPortraits();
   tabs.innerHTML='';
   CREATOR_TABS.forEach(t=>{
     const b=document.createElement('button');
@@ -5318,16 +5473,15 @@ function renderCreator(){
   const grid=$('crGrid'); grid.innerHTML='';
   creatorGroups(creatorTab).forEach(group=>{
     const wrap=document.createElement('div');
-    const label=document.createElement('div'); label.className='crLabel'; label.textContent=group.title;
-    const tiles=document.createElement('div'); tiles.className='crTiles';
+    const label=document.createElement('div'); label.className='crLabel'; label.textContent=group.title+' · '+group.tiles.length;
+    const tiles=document.createElement('div'); tiles.className='crTiles layers';
     group.tiles.forEach((tile,i)=>{
       const btn=document.createElement('button');
       btn.type='button';
-      const selected=group.kind==='drone'?curDrone===tile.id:group.kind==='skin'?curSkin===tile.id:avatarCustomization[group.key]===tile.id;
-      btn.className='crTile'+(selected?' on':'')+(tile.locked?' locked':'');
+      const selected=avatarCustomization[group.key]===tile.id;
+      btn.className='crTile layerTile'+(selected?' on':'');
       btn.style.animationDelay=(i*18)+'ms';
-      if(tile.swatch!=null){ const sw=document.createElement('span'); sw.className='sw'; sw.style.background=colorHex(tile.swatch); btn.appendChild(sw); }
-      else { const em=document.createElement('span'); em.className='em'; em.textContent=tile.emoji||'•'; btn.appendChild(em); }
+      btn.appendChild(layerThumb(group.layer, tile.id));
       const nm=document.createElement('span'); nm.className='nm'; nm.textContent=tile.name; btn.appendChild(nm);
       btn.addEventListener('click',()=>pickCreatorTile(group,tile));
       tiles.appendChild(btn);
@@ -5337,42 +5491,24 @@ function renderCreator(){
 }
 function pickCreatorTile(group,tile){
   const msg=$('crMsg');
-  if(tile.locked){ if(msg) msg.textContent='Unlock '+tile.name+' from the hangar with Drone Coins.'; return; }
-  if(group.kind==='drone') applyDrone(tile.id);
-  else if(group.kind==='skin') applySkin(tile.id);
-  else avatarCustomization[group.key]=tile.id;
+  avatarCustomization[group.key]=tile.id;
+  avatarCustomization=normalizeAvatar(avatarCustomization);
   creatorPop=1;
-  rebuildAvatars();
+  paintPilotPortraits();
   persistAvatar();
   if(msg) msg.textContent=tile.name+' equipped';
   renderCreator();
 }
 function randomizeAvatar(){
   const pick=a=>a[Math.floor(Math.random()*a.length)];
-  avatarCustomization.skinTone=pick(TONE)[1];
-  avatarCustomization.faceShape=pick(['normal','round','square']);
-  avatarCustomization.hairStyle=pick(['short','long','ponytail','bun','bald']);
-  avatarCustomization.hairColor=pick(HAIR_COLS)[1];
-  avatarCustomization.topStyle=pick(['shirt','jacket','tank']);
-  avatarCustomization.topColor=pick(CLOTH_COLS)[1];
-  avatarCustomization.bottomStyle=pick(['pants','shorts','skirt']);
-  avatarCustomization.bottomColor=pick(CLOTH_COLS)[1];
-  avatarCustomization.shoesColor=pick([0x1a1a1a,0xf2f2f2,0xc0392b,0x1d4e89]);
-  avatarCustomization.headwear=pick(['none','goggles','cap','headband']);
-  avatarCustomization.headwearColor=pick([0x2de0ff,0x1fa87a,0xd4a017,0xff5fa2]);
-  avatarCustomization.eyeColor=pick(EYE_COLS)[1];
-  avatarCustomization.eyebrowStyle=pick(['thin','normal','thick']);
-  avatarCustomization.noseSize=pick(['small','normal','large']);
-  avatarCustomization.mouthSize=pick(['small','normal','large']);
-  avatarCustomization.facialHair=pick(['none','mustache','goatee','beard']);
-  avatarCustomization.facialHairColor=avatarCustomization.hairColor;
-  const skins=Object.keys(SKINS).filter(id=>ownedSkins[id]);
-  const frames=Object.keys(DRONES).filter(id=>ownedDrones[id]);
-  if(skins.length) applySkin(pick(skins));
-  if(frames.length) applyDrone(pick(frames));
+  avatarCustomization.hair=pick(PILOT_LAYERS.hair).slug;
+  avatarCustomization.outfit=pick(PILOT_LAYERS.outfit).slug;
+  avatarCustomization.hat=pick(['none'].concat(PILOT_LAYERS.hat.map(item=>item.slug)));
+  avatarCustomization.drone=pick(PILOT_LAYERS.drone).slug;
+  avatarCustomization=normalizeAvatar(avatarCustomization);
   creatorPop=1;
-  rebuildAvatars();
-  if(creatorPerson&&creatorPerson.userData) creatorPerson.userData.cheer=1.2;
+  paintPilotPortraits();
+  popPilotPreview(true);
   persistAvatar();
   const msg=$('crMsg'); if(msg) msg.textContent='Surprise look ready';
   renderCreator();
@@ -5408,48 +5544,36 @@ function syncCreatorDrone(){
   creatorDrone.scale.set(0.72,0.72,0.72);
   creatorScene.add(creatorDrone);
 }
-function stepCreator(dt,t){
-  ensureCreator();
-  if(creatorPerson){
-    const s=1+(creatorPop>0?Math.sin(creatorPop*Math.PI)*0.07:0);
-    creatorPerson.scale.setScalar(s);
-    creatorPerson.position.y=0;
-    creatorPerson.rotation.y=0.28+Math.sin(t*0.6)*0.05;
-    animPerson(creatorPerson,false,dt,t);
-    if(creatorPop>0) creatorPop=Math.max(0,creatorPop-dt*1.35);
+function stepCreator(dt){
+  if(creatorPop>0){
+    const row=$('crPilot');
+    if(row){
+      const s=1+Math.sin(creatorPop*Math.PI)*0.03;
+      row.style.transform='scale('+s.toFixed(4)+')';
+    }
+    creatorPop=Math.max(0, creatorPop-(dt||0.016)*1.35);
+    if(creatorPop===0 && $('crPilot')) $('crPilot').style.transform='';
   }
-  if(creatorDrone){
-    creatorDrone.position.y=2.15+Math.sin(t*2.6)*0.08;
-    creatorDrone.rotation.y+=dt*0.9;
-  }
-  creatorCam.aspect=innerWidth/innerHeight;
-  creatorCam.updateProjectionMatrix();
-  creatorCam.position.set(innerWidth>800?-0.38:0, 1.35, 4.7);
-  creatorCam.lookAt(innerWidth>800?-0.02:0, 1.18, 0);
-  const prevMap=renderer.toneMapping, prevExp=renderer.toneMappingExposure;
-  renderer.toneMapping=THREE.NoToneMapping;
-  renderer.toneMappingExposure=1;
-  renderer.render(creatorScene, creatorCam);
-  renderer.toneMapping=prevMap;
-  renderer.toneMappingExposure=prevExp;
 }
 function closeAvatarCustomizer(save){
   customizingAvatar=false;
   const panel=$('avatarCustomizer');
   if(panel) panel.style.display='none';
+  if(renderer&&renderer.domElement) renderer.domElement.style.visibility='';
   if($('hud')) $('hud').style.visibility='';
   if(save) persistAvatar();
+  paintPilotPortraits();
   if(save&&routeInfo){ $('home').style.display='none'; enterRoom(); return; }
-  if(routeInfo) openHome(); else showAddr();
+  openHome();
 }
 function openAvatarCustomizer(){
   if(!account){ initAccount(); return; }
-  ensureCreator();
-  rebuildAvatars();
+  paintPilotPortraits();
   $('home').style.display='none';
   $('signup').style.display='none';
   if($('addr')) $('addr').style.display='none';
   if($('hud')) $('hud').style.visibility='hidden';
+  if(renderer&&renderer.domElement) renderer.domElement.style.visibility='hidden';
   customizingAvatar=true;
   const panel=$('avatarCustomizer');
   if(panel) panel.style.display='block';
@@ -5458,8 +5582,9 @@ function openAvatarCustomizer(){
 let cheerClose=false;
 if($('avSaveBtn')) $('avSaveBtn').addEventListener('click',()=>{
   if(cheerClose) return;
-  if(creatorPerson&&creatorPerson.userData){
-    creatorPerson.userData.cheer=1.15;
+  const row=$('crPilot');
+  if(row){
+    popPilotPreview(true);
     const msg=$('crMsg'); if(msg) msg.textContent='Look saved';
     cheerClose=true;
     setTimeout(()=>{ cheerClose=false; closeAvatarCustomizer(true); }, 900);
@@ -5467,7 +5592,7 @@ if($('avSaveBtn')) $('avSaveBtn').addEventListener('click',()=>{
 });
 if($('avResetBtn')) $('avResetBtn').addEventListener('click',()=>{
   avatarCustomization=normalizeAvatar(null);
-  creatorPop=1; rebuildAvatars(); persistAvatar(); renderCreator();
+  creatorPop=1; paintPilotPortraits(); persistAvatar(); renderCreator();
   const msg=$('crMsg'); if(msg) msg.textContent='Back to the starter look';
 });
 if($('crRandom')) $('crRandom').addEventListener('click',randomizeAvatar);
@@ -5484,7 +5609,15 @@ if(REMOTE){
 try{ localStorage.removeItem('coveToken'); }catch(e){}
 accountsDB.last=null;
 applySkin(curSkin); applyDrone(curDrone); P.batt=maxBattF(); moneyHUD();
-try{ const look=readPilotLook(); if(look){ avatarCustomization=normalizeAvatar(look); rebuildAvatars(); } }catch(e){}
+try{
+  const look=readPilotLook();
+  if(look){
+    avatarCustomization=normalizeAvatar(look);
+    if(['hair','outfit','hat','drone'].some(k=>look[k]!==avatarCustomization[k])) writePilotLook();
+    rebuildAvatars();
+  }
+  paintPilotPortraits();
+}catch(e){}
 initAccount();
 initThemeButton();
 setSgMode('register');

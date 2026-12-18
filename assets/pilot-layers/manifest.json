@@ -1,0 +1,249 @@
+{
+  "baseBody": "base-body.png",
+  "pilotSize": [
+    512,
+    683
+  ],
+  "droneSize": [
+    512,
+    512
+  ],
+  "hair": [
+    {
+      "slug": "afro-puffs",
+      "label": "Afro Puffs",
+      "file": "hair/afro-puffs.png"
+    },
+    {
+      "slug": "buzz-cut",
+      "label": "Buzz Cut",
+      "file": "hair/buzz-cut.png"
+    },
+    {
+      "slug": "curly-bob",
+      "label": "Curly Bob",
+      "file": "hair/curly-bob.png"
+    },
+    {
+      "slug": "locs",
+      "label": "Locs",
+      "file": "hair/locs.png"
+    },
+    {
+      "slug": "long-straight-black",
+      "label": "Long Straight Black",
+      "file": "hair/long-straight-black.png"
+    },
+    {
+      "slug": "long-wavy",
+      "label": "Long Wavy",
+      "file": "hair/long-wavy.png"
+    },
+    {
+      "slug": "mohawk",
+      "label": "Mohawk",
+      "file": "hair/mohawk.png"
+    },
+    {
+      "slug": "ponytail-braids",
+      "label": "Ponytail Braids",
+      "file": "hair/ponytail-braids.png"
+    },
+    {
+      "slug": "red-pigtails",
+      "label": "Red Pigtails",
+      "file": "hair/red-pigtails.png"
+    },
+    {
+      "slug": "side-swept-silver",
+      "label": "Side Swept Silver",
+      "file": "hair/side-swept-silver.png"
+    },
+    {
+      "slug": "spiky-blue",
+      "label": "Spiky Blue",
+      "file": "hair/spiky-blue.png"
+    },
+    {
+      "slug": "swoop",
+      "label": "Swoop",
+      "file": "hair/swoop.png"
+    },
+    {
+      "slug": "twin-buns",
+      "label": "Twin Buns",
+      "file": "hair/twin-buns.png"
+    }
+  ],
+  "outfit": [
+    {
+      "slug": "arctic-parka",
+      "label": "Arctic Parka",
+      "file": "outfit/arctic-parka.png"
+    },
+    {
+      "slug": "desert-scout",
+      "label": "Desert Scout",
+      "file": "outfit/desert-scout.png"
+    },
+    {
+      "slug": "explorer-vest",
+      "label": "Explorer Vest",
+      "file": "outfit/explorer-vest.png"
+    },
+    {
+      "slug": "flight-jacket",
+      "label": "Flight Jacket",
+      "file": "outfit/flight-jacket.png"
+    },
+    {
+      "slug": "lab-coat-engineer",
+      "label": "Lab Coat Engineer",
+      "file": "outfit/lab-coat-engineer.png"
+    },
+    {
+      "slug": "mechanic-overalls",
+      "label": "Mechanic Overalls",
+      "file": "outfit/mechanic-overalls.png"
+    },
+    {
+      "slug": "neon-cyber-jacket",
+      "label": "Neon Cyber Jacket",
+      "file": "outfit/neon-cyber-jacket.png"
+    },
+    {
+      "slug": "racing-jacket",
+      "label": "Racing Jacket",
+      "file": "outfit/racing-jacket.png"
+    },
+    {
+      "slug": "rain-poncho",
+      "label": "Rain Poncho",
+      "file": "outfit/rain-poncho.png"
+    },
+    {
+      "slug": "sky-captain-coat",
+      "label": "Sky Captain Coat",
+      "file": "outfit/sky-captain-coat.png"
+    },
+    {
+      "slug": "sky-flight-suit-cape",
+      "label": "Sky Flight Suit Cape",
+      "file": "outfit/sky-flight-suit-cape.png"
+    },
+    {
+      "slug": "stealth-night-suit",
+      "label": "Stealth Night Suit",
+      "file": "outfit/stealth-night-suit.png"
+    },
+    {
+      "slug": "team-jersey",
+      "label": "Team Jersey",
+      "file": "outfit/team-jersey.png"
+    }
+  ],
+  "hat": [
+    {
+      "slug": "bandana",
+      "label": "Bandana",
+      "file": "hat/bandana.png"
+    },
+    {
+      "slug": "baseball-cap",
+      "label": "Baseball Cap",
+      "file": "hat/baseball-cap.png"
+    },
+    {
+      "slug": "beanie",
+      "label": "Beanie",
+      "file": "hat/beanie.png"
+    },
+    {
+      "slug": "cat-ears",
+      "label": "Cat Ears",
+      "file": "hat/cat-ears.png"
+    },
+    {
+      "slug": "cowboy-hat",
+      "label": "Cowboy Hat",
+      "file": "hat/cowboy-hat.png"
+    },
+    {
+      "slug": "goggles",
+      "label": "Goggles",
+      "file": "hat/goggles.png"
+    },
+    {
+      "slug": "headset-mic",
+      "label": "Headset Mic",
+      "file": "hat/headset-mic.png"
+    },
+    {
+      "slug": "helmet-visor",
+      "label": "Helmet Visor",
+      "file": "hat/helmet-visor.png"
+    },
+    {
+      "slug": "propeller-crown",
+      "label": "Propeller Crown",
+      "file": "hat/propeller-crown.png"
+    },
+    {
+      "slug": "ranger-hat",
+      "label": "Ranger Hat",
+      "file": "hat/ranger-hat.png"
+    },
+    {
+      "slug": "starry-hood",
+      "label": "Starry Hood",
+      "file": "hat/starry-hood.png"
+    }
+  ],
+  "drone": [
+    {
+      "slug": "airbit2-original",
+      "label": "Airbit2 Original",
+      "file": "drone/airbit2-original.png"
+    },
+    {
+      "slug": "birch-blue",
+      "label": "Birch Blue",
+      "file": "drone/birch-blue.png"
+    },
+    {
+      "slug": "black-orange",
+      "label": "Black Orange",
+      "file": "drone/black-orange.png"
+    },
+    {
+      "slug": "camo-green",
+      "label": "Camo Green",
+      "file": "drone/camo-green.png"
+    },
+    {
+      "slug": "clear-acrylic",
+      "label": "Clear Acrylic",
+      "file": "drone/clear-acrylic.png"
+    },
+    {
+      "slug": "galaxy-purple",
+      "label": "Galaxy Purple",
+      "file": "drone/galaxy-purple.png"
+    },
+    {
+      "slug": "gold",
+      "label": "Gold",
+      "file": "drone/gold.png"
+    },
+    {
+      "slug": "red-yellow",
+      "label": "Red Yellow",
+      "file": "drone/red-yellow.png"
+    },
+    {
+      "slug": "white-green",
+      "label": "White Green",
+      "file": "drone/white-green.png"
+    }
+  ]
+}

@@ -2,6 +2,9 @@
   "name": "cove-to-harmony",
   "version": "1.0.0",
   "private": true,
+  "scripts": {
+    "build": "node scripts/verify-pilot-layers.mjs"
+  },
   "dependencies": {
     "@netlify/blobs": "^8.1.0"
   }
